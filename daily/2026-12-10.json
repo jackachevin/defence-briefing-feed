@@ -1,0 +1,172 @@
+{
+  "date": "2026-12-10",
+  "made_at": "2026-12-10T09:07+00:00",
+  "overview": "Uncrewed systems dominate the day: the US Air Force has shown the range of its Collaborative Combat Aircraft drones and is defending a separate programme to replace the MQ-9 Reaper, while the US Army has flown a pilotless Black Hawk and the Coast Guard is buying drone boats. Counter-drone and air defence are a second theme. Germany has revived its Army Air Defence Force, Romania is joining a German-led air defence procurement, and US experts told Congress the American military has failed to learn Ukraine's counter-drone lessons. Long-range strike and deterrence feature strongly, with France launching a 2,500 km conventional ballistic missile programme, USS Zumwalt refitted for hypersonic missiles, and a Policy Exchange commission urging changes to Britain's nuclear posture. On Ukraine, Zelenskyy warned of deepening Russian ties with North Korea and Iran, and tensions with Washington surfaced after Rubio called him ungrateful.",
+  "topics": [
+    {
+      "name": "Ukraine war",
+      "stories": [
+        {
+          "title": "Russia escalates global tensions by deepening ties with American adversaries, Zelenskyy says",
+          "link": "https://www.defensenews.com/global/europe/2026/12/09/russia-escalates-global-tensions-by-deepening-ties-with-american-adversaries-zelenskyy-says/",
+          "source": "Defense News",
+          "published": "2026-12-09T22:15:43+00:00",
+          "summary": "Zelenskyy accused Russia of escalating the war by planning to bring in another 50,000 North Korean troops and by deepening defence ties with Iran. He also noted that Russian drones have entered many European countries. Experts at a US congressional hearing warned that North Korea, Iran and China are sustaining Russia's war effort and that NATO is not agile enough to counter Russian hybrid warfare.",
+          "also_reported": []
+        },
+        {
+          "title": "US Army ‘absolutely failed’ to learn Ukraine’s counter-drone lessons, experts tell Congress",
+          "link": "https://www.defensenews.com/global/europe/2026/12/09/us-army-absolutely-failed-to-learn-ukraines-counter-drone-lessons-experts-tell-congress/",
+          "source": "Defense News",
+          "published": "2026-12-09T17:42:57+00:00",
+          "summary": "Experts told a House subcommittee that the US Army has failed to learn Ukraine's counter-drone lessons, citing its inability to stop Iranian-designed Shahed drones hitting US bases in the Gulf. They praised Ukraine's low-cost use of drones, interceptors and electronic warfare and said Ukraine is now inflicting heavy losses on Russia. Lawmakers also debated how Europe and the US should share the cost of supporting Ukraine.",
+          "also_reported": []
+        },
+        {
+          "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
+          "link": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "published": "2026-12-09T19:25:51+00:00",
+          "summary": "Rubio called Zelensky ungrateful after Zelensky accused the Trump administration in an interview of not wanting Ukraine to win the war against Russia.",
+          "also_reported": []
+        },
+        {
+          "title": "Tracing the victims of one of Russia's deadliest attacks on Ukraine",
+          "link": "https://www.bbc.co.uk/news/videos/c6x294k2jp8do?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "published": "2026-12-09T09:31:05+00:00",
+          "summary": "The BBC's Sarah Rainsford traces the stories of people killed in one of Russia's deadliest strikes on Ukraine.",
+          "also_reported": []
+        }
+      ]
+    },
+    {
+      "name": "Defence start-ups",
+      "stories": []
+    },
+    {
+      "name": "AI in defence",
+      "stories": [
+        {
+          "title": "Pilotless Black Hawk completes autonomous mission in US Army test",
+          "link": "https://www.army-technology.com/news/us-army-blackhawk-autonomous-test/",
+          "source": "Army Technology",
+          "published": "2026-12-09T17:42:56+00:00",
+          "summary": "A Black Hawk helicopter fitted with an autonomous control system completed a pilotless flight in a US Army test at Redstone Arsenal, Alabama.",
+          "also_reported": []
+        }
+      ]
+    },
+    {
+      "name": "Missile and drone warfare",
+      "stories": [
+        {
+          "title": "USAF Fighter Drones Flying 1,700 Miles Unescorted Across The Country Is A Big Deal",
+          "link": "https://www.twz.com/uncategorized/usaf-fighter-drones-flying-1700-miles-unescorted-across-the-country-is-a-big-deal",
+          "source": "TWZ",
+          "published": "2026-12-09T20:58:55+00:00",
+          "summary": "Four US Air Force YFQ-42 and YFQ-44 Collaborative Combat Aircraft drones flew 1,700 nautical miles non-stop and without chase planes, from Creech AFB in Nevada to Tyndall AFB in Florida, for their first large-force exercise, Emerald Flag. Air Force leaders said the flight shows the drones' range and cost-effectiveness. The flight also raises questions about how uncrewed aircraft are managed in US national airspace, while the service aims to buy at least 500 such drones by 2032.",
+          "also_reported": []
+        },
+        {
+          "title": "France Eyes Conventional Medium-Range Ballistic Missile Capability",
+          "link": "https://www.twz.com/land/france-eyes-conventional-medium-range-ballistic-missile-capability",
+          "source": "TWZ",
+          "published": "2026-12-09T19:41:09+00:00",
+          "summary": "France's procurement agency, the DGA, has commissioned ArianeGroup to carry out a risk-reduction study for a 2,500 km ground-launched ballistic missile with a conventional warhead, for possible deployment from 2035. It would give France a conventional option below the nuclear threshold and could put Moscow within reach. The move responds to Russia's growing missile arsenal, including the Oreshnik.",
+          "also_reported": [
+            {
+              "source": "Defense News",
+              "link": "https://www.defensenews.com/global/europe/2026/12/09/france-starts-work-on-ground-launched-deep-strike-ballistic-missile-for-2035/"
+            }
+          ]
+        },
+        {
+          "title": "Germany Revives Army Air Defense Force To Counter Drone Threat",
+          "link": "https://www.twz.com/land/germany-revives-army-air-defense-force-to-counter-drone-threat",
+          "source": "TWZ",
+          "published": "2026-12-09T17:08:26+00:00",
+          "summary": "Germany re-established its Army Air Defence Force on 7 December 2026, reviving a branch disbanded in 2012, and activated a counter-drone battery. The force will start with the Ozelot system and later receive Skyranger 30, IRIS-T SLS and IRIS-T SLM, although Skyranger deliveries face delays. The move reflects lessons from Ukraine about the threat from drones and missiles.",
+          "also_reported": []
+        },
+        {
+          "title": "US Air Force needs multiple large combat drone designs for different missions, general says",
+          "link": "https://www.defensenews.com/industry/techwatch/2026/12/09/us-air-force-needs-multiple-large-combat-drone-designs-for-different-missions-general-says/",
+          "source": "Defense News",
+          "published": "2026-12-09T20:26:56+00:00",
+          "summary": "Lt Gen Luke Cropsey defended the US Air Force's new Massed Modular Aircraft programme, which will replace the MQ-9 Reaper, arguing it fills a different role from the Collaborative Combat Aircraft. The MMA is meant for long-range payload delivery, surveillance and strike at around $10 million per aircraft. The US has reportedly lost about 50 MQ-9s in the campaign against Iran.",
+          "also_reported": []
+        },
+        {
+          "title": "US Army ‘absolutely failed’ to learn Ukraine’s counter-drone lessons, experts tell Congress",
+          "link": "https://www.defensenews.com/global/europe/2026/12/09/us-army-absolutely-failed-to-learn-ukraines-counter-drone-lessons-experts-tell-congress/",
+          "source": "Defense News",
+          "published": "2026-12-09T17:42:57+00:00",
+          "summary": "Experts told a House subcommittee that the US Army has failed to learn Ukraine's counter-drone lessons, citing its inability to stop Iranian-designed Shahed drones hitting US bases in the Gulf. They praised Ukraine's low-cost use of drones, interceptors and electronic warfare and said Ukraine is now inflicting heavy losses on Russia. Lawmakers also debated how Europe and the US should share the cost of supporting Ukraine.",
+          "also_reported": []
+        },
+        {
+          "title": "US Navy successfully tests new missile launcher to boost NATO’s power at sea",
+          "link": "https://www.defensenews.com/industry/techwatch/2026/12/09/us-navy-successfully-tests-new-missile-launcher-to-boost-natos-power-at-sea/",
+          "source": "Defense News",
+          "published": "2026-12-09T14:35:14+00:00",
+          "summary": "The US Navy successfully live-fired the NATO-developed Evolved Sea Sparrow Missile from BAE Systems' new Adaptable Deck Launcher at China Lake, California. The launcher can double the number of missiles available on each ship and is set to replace the MK 29 launcher. This strengthens ship self-defence for NATO navies.",
+          "also_reported": []
+        },
+        {
+          "title": "Romania joins Germany in buying air-defense tech for Black Sea operations",
+          "link": "https://www.defensenews.com/global/europe/2026/12/09/romania-joins-germany-in-buying-air-defense-tech-for-black-sea-operations/",
+          "source": "Defense News",
+          "published": "2026-12-09T12:17:16+00:00",
+          "summary": "Romania will buy two Airbus Surface-to-Air Missile Operations Centre systems, worth about €158 million, through a joint procurement led by Germany under the European Sky Shield Initiative, financed by EU SAFE loans. The systems coordinate ground-based air defences and are due for delivery between 2028 and 2030. Romania says the purchase responds to growing aerial threats in the Black Sea region.",
+          "also_reported": []
+        },
+        {
+          "title": "Dreadnought subs should carry full missile load, report says",
+          "link": "https://ukdefencejournal.org.uk/dreadnought-subs-should-carry-full-missile-load-report-says/",
+          "source": "UK Defence Journal",
+          "published": "2026-12-09T17:30:04+00:00",
+          "summary": "A Policy Exchange commission chaired by Lord Case recommends that each Dreadnought-class submarine carry twelve Trident missiles rather than eight, with more warheads on each missile. It also urges study of a fifth ballistic missile submarine, better maintenance and continuous warhead production. These recommendations bear directly on the future scale of Britain's nuclear deterrent.",
+          "also_reported": [
+            {
+              "source": "UK Defence Journal",
+              "link": "https://ukdefencejournal.org.uk/report-proposes-nuclear-cruise-missiles-for-british-subs/"
+            }
+          ]
+        },
+        {
+          "title": "American stealth cruiser fitted for hypersonic strike missiles",
+          "link": "https://ukdefencejournal.org.uk/american-stealth-cruiser-fitted-for-hypersonic-strike-missiles/",
+          "source": "UK Defence Journal",
+          "published": "2026-12-09T11:06:16+00:00",
+          "summary": "USS Zumwalt has completed a refit at Ingalls Shipbuilding in which its guns were replaced with large missile launch tubes. This makes it the first US warship ready to carry the Conventional Prompt Strike hypersonic weapon. The UK is pursuing its own hypersonic work, including with Germany.",
+          "also_reported": []
+        },
+        {
+          "title": "Colombian president says his helicopter was targeted in fatal drone attack",
+          "link": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "published": "2026-12-10T06:07:39+00:00",
+          "summary": "Colombia's president said his helicopter was targeted in a drone attack, which he called a terrorist attack, after a drone crashed into a house and killed a woman.",
+          "also_reported": []
+        },
+        {
+          "title": "Defense Business Brief: RNDF vibes; Coast Guard drone boats; and a little more",
+          "link": "https://www.defenseone.com/business/2026/12/defense-business-brief-rndf-vibes-coast-guard-drone-boats-and-little-more/417695/",
+          "source": "Defense One - All Content",
+          "published": "2026-12-10T05:54:01+00:00",
+          "summary": "At the Reagan National Defense Forum, President Trump pressed Congress for a $1.5 trillion defence budget, although attendees expressed uncertainty about the year ahead. The Coast Guard awarded contracts to AEVEX for drone boats and to HavocAI for autonomy, after a downed F-16 pilot was rescued by a Saronic drone boat. Defence start-ups including Overland AI and Covenant also raised large funding rounds.",
+          "also_reported": []
+        },
+        {
+          "title": "Drone warfare belies Nvidia CEO’s claims that China’s military can’t use older chips",
+          "link": "https://www.defenseone.com/technology/2026/12/drone-warfare-belies-nvidia-ceos-claims-chinas-military-cant-use-older-chips/417694/",
+          "source": "Defense One - All Content",
+          "published": "2026-12-10T05:51:39+00:00",
+          "summary": "The article argues that drone warfare in Ukraine disproves Nvidia CEO Jensen Huang's claim that older chips sold to China pose no military risk. Ukrainian soldiers and drone makers say commodity chips are vital for building drones, and older Nvidia chips have reportedly been used to train AI to identify targets in satellite imagery. The debate matters for US export controls and the supply of components for military drones.",
+          "also_reported": []
+        }
+      ]
+    }
+  ]
+}

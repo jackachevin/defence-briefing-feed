@@ -1,0 +1,161 @@
+{
+  "date": "2026-12-09",
+  "made_at": "2026-12-09T20:03+00:00",
+  "overview": "Long-range strike and missile capability dominate the day. France has launched a conventional 2,500km ground-launched ballistic missile programme for 2035, a Policy Exchange commission urges a fuller Trident load and nuclear cruise missiles for British submarines, and USS Zumwalt has been readied for hypersonic Conventional Prompt Strike. Air and counter-drone defence is a second strand, prompted largely by lessons from Ukraine and the Iran war: Germany has revived its Army Air Defence Force, Romania is buying Airbus air-defence command systems, the US Navy has tested a new ESSM launcher, and L3Harris has tested an RF-guided 70mm interceptor. US experts told Congress the Army has failed to learn Ukraine's counter-drone lessons, while China has unveiled mass-producible Shahed-like drones and the US Navy wrestles with deploying drone boats at global scale. Autonomy is also advancing, with the US Army flying a pilotless Black Hawk, while Ukraine-related diplomacy and the human cost of Russian strikes continue to feature.",
+  "topics": [
+    {
+      "name": "Ukraine war",
+      "stories": [
+        {
+          "title": "US Army ‘absolutely failed’ to learn Ukraine’s counter-drone lessons, experts tell Congress",
+          "link": "https://www.defensenews.com/global/europe/2026/12/09/us-army-absolutely-failed-to-learn-ukraines-counter-drone-lessons-experts-tell-congress/",
+          "source": "Defense News",
+          "published": "2026-12-09T17:42:57+00:00",
+          "summary": "Experts told a House subcommittee that the US Army has failed to learn Ukraine's counter-drone lessons, noting that US bases could not shoot down Shahed-type drones during the Iran war. Witnesses praised Ukraine's battlefield performance and argued that continued support for Kyiv serves US interests. Lawmakers also debated burden-sharing with Europe.",
+          "also_reported": []
+        },
+        {
+          "title": "Romania joins Germany in buying air-defense tech for Black Sea operations",
+          "link": "https://www.defensenews.com/global/europe/2026/12/09/romania-joins-germany-in-buying-air-defense-tech-for-black-sea-operations/",
+          "source": "Defense News",
+          "published": "2026-12-09T12:17:16+00:00",
+          "summary": "Romania plans to buy two Airbus SAMOC air-defence command-and-control systems for about €158.3 million, in a joint procurement led by Germany under the European Sky Shield Initiative. The purchase will be financed by EU SAFE loans, with deliveries due in 2028-2030. Romania says it is needed to counter aerial threats in the Black Sea region.",
+          "also_reported": []
+        },
+        {
+          "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
+          "link": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "published": "2026-12-09T19:25:51+00:00",
+          "summary": "US Secretary of State Marco Rubio called Ukrainian President Volodymyr Zelensky 'ungrateful' after Zelensky accused the Trump administration of not wanting Ukraine to win the war against Russia.",
+          "also_reported": []
+        },
+        {
+          "title": "Tracing the victims of one of Russia's deadliest attacks on Ukraine",
+          "link": "https://www.bbc.co.uk/news/videos/c6x294k2jp8do?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "published": "2026-12-09T09:31:05+00:00",
+          "summary": "The BBC's Sarah Rainsford traces the stories of people killed in one of Russia's deadliest strikes on Ukraine.",
+          "also_reported": []
+        }
+      ]
+    },
+    {
+      "name": "Defence start-ups",
+      "stories": []
+    },
+    {
+      "name": "AI in defence",
+      "stories": [
+        {
+          "title": "Autonomous Black Hawk navigates, lands without assistance",
+          "link": "https://www.defensenews.com/industry/2026/12/08/autonomous-black-hawk-navigates-lands-without-assistance/",
+          "source": "Defense News",
+          "published": "2026-12-08T21:28:35+00:00",
+          "summary": "A US Army UH-60L Black Hawk converted for optional piloting, known as RUC-60, completed a two-hour autonomous flight at Redstone. It took off, navigated and landed in an unprepared field without steering input, supervised from more than 50 miles away. This advances Army efforts to resupply troops without risking crews.",
+          "also_reported": [
+            {
+              "source": "Army Technology",
+              "link": "https://www.army-technology.com/news/us-army-blackhawk-autonomous-test/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Missile and drone warfare",
+      "stories": [
+        {
+          "title": "France Eyes Conventional Medium-Range Ballistic Missile Capability",
+          "link": "https://www.twz.com/land/france-eyes-conventional-medium-range-ballistic-missile-capability",
+          "source": "TWZ",
+          "published": "2026-12-09T19:41:09+00:00",
+          "summary": "France's procurement agency, the DGA, has commissioned ArianeGroup to carry out a risk-reduction study for a 2,500km ground-launched ballistic missile with a conventional warhead, for possible deployment from 2035. It would mark France's return to ground-launched ballistic missiles after about three decades. The aim is to give decision-makers a conventional option below the nuclear threshold amid concern over Russia's Oreshnik missile.",
+          "also_reported": [
+            {
+              "source": "Defense News",
+              "link": "https://www.defensenews.com/global/europe/2026/12/09/france-starts-work-on-ground-launched-deep-strike-ballistic-missile-for-2035/"
+            }
+          ]
+        },
+        {
+          "title": "Germany Revives Army Air Defense Force To Counter Drone Threat",
+          "link": "https://www.twz.com/land/germany-revives-army-air-defense-force-to-counter-drone-threat",
+          "source": "TWZ",
+          "published": "2026-12-09T17:08:26+00:00",
+          "summary": "Germany has re-established its Army Air Defence Force, which was disbanded in 2012, and has also activated a counter-drone battery. The force will start with the Ozelot system and later receive Skyranger 30 and IRIS-T SLS/SLM, though Skyranger deliveries face delays. The move reflects lessons from Ukraine about the threat from drones and missiles.",
+          "also_reported": []
+        },
+        {
+          "title": "New Radio Frequency-Guided Anti-Air Interceptor Fits Into 70mm Rocket Pods",
+          "link": "https://www.twz.com/air/new-radio-frequency-guided-anti-air-interceptor-fits-into-70mm-rocket-pods",
+          "source": "TWZ",
+          "published": "2026-12-09T00:10:23+00:00",
+          "summary": "L3Harris has demonstrated an anti-air interceptor with an RF seeker that can be fired from 70mm rocket pods, in a test at Yuma Proving Ground conducted with the US Navy. Unlike the laser-guided APKWS II, it could home on targets by itself in any weather. That could improve low-cost counter-drone defence.",
+          "also_reported": []
+        },
+        {
+          "title": "China’s Shahed-Like Drones Point To A Potentially Alarming New Scale Of Aerial Warfare",
+          "link": "https://www.twz.com/air/chinas-shahed-like-drones-point-to-a-potentially-alarming-new-scale-of-aerial-warfare",
+          "source": "TWZ",
+          "published": "2026-12-08T21:49:08+00:00",
+          "summary": "China has unveiled the jet-powered CS-200 and CS-500 one-way attack drones at Airshow China 2026. Their maker claims production could eventually reach 100,000 a year using automotive-style manufacturing. Chinese media also claim swarming and autonomous combat management, but these claims are unverified, and the drones point to a potentially alarming scale of drone warfare.",
+          "also_reported": []
+        },
+        {
+          "title": "Navy’s Top Admiral Says Getting Drone Boats To The Fight Is The Hard Part",
+          "link": "https://www.twz.com/sea/navys-top-admiral-says-getting-drone-boats-to-the-fight-is-the-hard-part",
+          "source": "TWZ",
+          "published": "2026-12-08T21:30:09+00:00",
+          "summary": "The US Chief of Naval Operations, Adm. Daryl Caudle, said the hard part for the US Navy is deploying and sustaining drone boats across vast oceans, unlike Ukraine's largely Black Sea campaign. He cited shrinking basing access, including Bahrain facilities made unusable by Iranian attacks, as well as sea-state limits. The Navy is experimenting with using amphibious ships as motherships for the drone boats.",
+          "also_reported": []
+        },
+        {
+          "title": "US Army ‘absolutely failed’ to learn Ukraine’s counter-drone lessons, experts tell Congress",
+          "link": "https://www.defensenews.com/global/europe/2026/12/09/us-army-absolutely-failed-to-learn-ukraines-counter-drone-lessons-experts-tell-congress/",
+          "source": "Defense News",
+          "published": "2026-12-09T17:42:57+00:00",
+          "summary": "Experts told a House subcommittee that the US Army has failed to learn Ukraine's counter-drone lessons, noting that US bases could not shoot down Shahed-type drones during the Iran war. Witnesses praised Ukraine's battlefield performance and argued that continued support for Kyiv serves US interests. Lawmakers also debated burden-sharing with Europe.",
+          "also_reported": []
+        },
+        {
+          "title": "US Navy successfully tests new missile launcher to boost NATO’s power at sea",
+          "link": "https://www.defensenews.com/industry/techwatch/2026/12/09/us-navy-successfully-tests-new-missile-launcher-to-boost-natos-power-at-sea/",
+          "source": "Defense News",
+          "published": "2026-12-09T14:35:14+00:00",
+          "summary": "The US Navy has successfully live-fired the Evolved Sea Sparrow Missile from BAE Systems' new Adaptable Deck Launcher at China Lake. The launcher could double ESSM capacity per ship and is set to replace the MK 29 launcher. The test was led by the 12-nation NATO SEASPARROW programme.",
+          "also_reported": []
+        },
+        {
+          "title": "Romania joins Germany in buying air-defense tech for Black Sea operations",
+          "link": "https://www.defensenews.com/global/europe/2026/12/09/romania-joins-germany-in-buying-air-defense-tech-for-black-sea-operations/",
+          "source": "Defense News",
+          "published": "2026-12-09T12:17:16+00:00",
+          "summary": "Romania plans to buy two Airbus SAMOC air-defence command-and-control systems for about €158.3 million, in a joint procurement led by Germany under the European Sky Shield Initiative. The purchase will be financed by EU SAFE loans, with deliveries due in 2028-2030. Romania says it is needed to counter aerial threats in the Black Sea region.",
+          "also_reported": []
+        },
+        {
+          "title": "Dreadnought subs should carry full missile load, report says",
+          "link": "https://ukdefencejournal.org.uk/dreadnought-subs-should-carry-full-missile-load-report-says/",
+          "source": "UK Defence Journal",
+          "published": "2026-12-09T17:30:04+00:00",
+          "summary": "A Policy Exchange commission chaired by Lord Case recommends that each Dreadnought-class submarine carry twelve Trident missiles rather than eight, with more warheads per missile. It also calls for studies into improving submarine availability, continuous warhead production and closer UK-French submarine coordination. The report reflects doubts about US commitments to Europe.",
+          "also_reported": [
+            {
+              "source": "UK Defence Journal",
+              "link": "https://ukdefencejournal.org.uk/report-proposes-nuclear-cruise-missiles-for-british-subs/"
+            }
+          ]
+        },
+        {
+          "title": "American stealth cruiser fitted for hypersonic strike missiles",
+          "link": "https://ukdefencejournal.org.uk/american-stealth-cruiser-fitted-for-hypersonic-strike-missiles/",
+          "source": "UK Defence Journal",
+          "published": "2026-12-09T11:06:16+00:00",
+          "summary": "USS Zumwalt has completed a refit at Ingalls in which its guns were replaced with launchers for the Conventional Prompt Strike hypersonic weapon, making it the first US Navy ship set to carry it. Lessons from the work are being applied to Lyndon B. Johnson, the third ship of the class. The UK is pursuing its own hypersonic work with Germany.",
+          "also_reported": []
+        }
+      ]
+    }
+  ]
+}
