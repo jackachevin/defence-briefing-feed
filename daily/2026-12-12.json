@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-12",
+  "made_at": "2026-12-12T06:50+00:00",
+  "overview": "Air and missile defence dominates the day, with Germany buying about 400 Patriot interceptors to replace those sent to Ukraine and re-establishing its Army air defence branch around Skyranger and a new IRIS-T SLS missile vehicle. Drones are a common thread: one analysis links Iranian-designed one-way attack drones spreading among Iran, Russia, China and North Korea to a deadly March strike in Kuwait, while Lockheed Martin has tested swarm autonomy software and a candidate Stinger replacement. On Ukraine, the war remains deadly, with Russian strikes on buses and a car bomb in Kyiv that killed senior military figures, even as Kyiv and Moscow signal support for Trump-backed holiday ceasefires. Supply pressures are also clear: Saudi buying is draining the global artillery ammunition market Ukraine relies on, and Wes Streeting has raised Starlink and Starshield disruption with Pete Hegseth. Missile industrial capacity is growing too, with Australia placing the first order at a new Kongsberg factory for the Naval Strike Missile, which the Royal Navy also uses.",
+  "topics": [
+    {
+      "name": "Ukraine war",
+      "stories": [
+        {
+          "title": "Saudi Arabia Is “Sweeping Everything” Off The Artillery Shell Marketplace, Ukrainian Arms Maker Warns",
+          "link": "https://www.twz.com/news-features/saudi-arabia-is-sweeping-everything-off-the-artillery-shell-marketplace-ukrainian-arms-maker-warns",
+          "source": "TWZ",
+          "published": "2026-12-11T20:56:53+00:00",
+          "summary": "The head of Ukrainian Armor warns that Saudi Arabia, which is fighting the Houthis in Yemen, is buying up artillery ammunition and propellant on global markets that Ukraine depends on. Analysts agree that propellant is the main choke point, and that the problem is made worse because the Trump administration has not continued the Biden-era shell donations.",
+          "also_reported": []
+        },
+        {
+          "title": "Streeting raised Starlink disruption in Ukraine with Hegseth",
+          "link": "https://ukdefencejournal.org.uk/streeting-raised-starlink-disruption-in-ukraine-with-hegseth/",
+          "source": "UK Defence Journal",
+          "published": "2026-12-11T18:00:25+00:00",
+          "summary": "Defence Secretary Wes Streeting told the Commons he has raised concerns with Pete Hegseth about disruption to the Starlink and Starshield services used by Ukrainian forces. This is the first confirmation that he has taken the issue up with Hegseth. The Ministry of Defence will not say how restrictions might affect British forces, which also use the service.",
+          "also_reported": []
+        },
+        {
+          "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+          "link": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "published": "2026-12-12T06:02:14+00:00",
+          "summary": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals, with both sides signalling support for Christmas and New Year ceasefires.",
+          "also_reported": []
+        },
+        {
+          "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+          "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "published": "2026-12-11T22:21:56+00:00",
+          "summary": "At least 25 people were killed in Russian strikes on buses in one Ukrainian city, part of attacks that killed 29 across Ukraine. Zelensky called the bus strike 'insane'. The attacks followed the deaths of three senior Ukrainian military figures in a car explosion in Kyiv.",
+          "also_reported": []
+        },
+        {
+          "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
+          "link": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "published": "2026-12-11T16:43:48+00:00",
+          "summary": "The BBC reports from the scene of an apparent targeted car bomb attack in Kyiv that killed four people, including Ukrainian military chiefs.",
+          "also_reported": []
+        }
+      ]
+    },
+    {
+      "name": "Defence start-ups",
+      "stories": []
+    },
+    {
+      "name": "AI in defence",
+      "stories": [
+        {
+          "title": "Lockheed demonstrates drone swarm autonomy, guided test of potential Stinger replacement",
+          "link": "https://www.defensenews.com/industry/techwatch/2026/12/11/lockheed-demonstrates-drone-swarm-autonomy-guided-test-of-potential-stinger-replacement/",
+          "source": "Defense News",
+          "published": "2026-12-11T15:37:12+00:00",
+          "summary": "Lockheed Martin said one operator controlled a swarm of more than 30 drones using its Lion Swarm Autonomy software, which carried out autonomous target recognition, tracking and strikes. Separately, its QuadStar missile, competing to replace the Army's Stinger, completed a guided flight test. Both tests reflect US efforts to prepare for autonomous warfare and to counter a growing drone threat.",
+          "also_reported": []
+        }
+      ]
+    },
+    {
+      "name": "Missile and drone warfare",
+      "stories": [
+        {
+          "title": "Adversary drone cooperation expands amid new, higher casualty numbers",
+          "link": "https://www.defensenews.com/opinion/2026/12/11/adversary-drone-cooperation-expands-amid-new-higher-casualty-numbers/",
+          "source": "Defense News",
+          "published": "2026-12-11T21:01:42+00:00",
+          "summary": "New reporting shows at least 43 US service members were wounded, as well as six killed, in a March 1 drone strike in Kuwait. The piece traces how the Iranian Shahed-136 one-way attack drone spread to Russia, China and North Korea, and how Russia later passed upgrades back to Iran. It argues that countering the threat needs closer allied cooperation, including with Ukraine, and more counter-drone investment.",
+          "also_reported": []
+        },
+        {
+          "title": "German parliament approves €3 billion in military purchases, mostly Patriot missiles",
+          "link": "https://www.defensenews.com/global/europe/2026/12/11/german-parliament-approves-e3-billion-in-military-purchases-mostly-patriot-missiles/",
+          "source": "Defense News",
+          "published": "2026-12-11T16:07:28+00:00",
+          "summary": "Germany's parliamentary budget committee approved a package reportedly worth about €3 billion, of which around €2.4 billion is for roughly 400 Patriot GEM-T interceptors to replenish stocks sent to Ukraine. The package also covers GBU-31 bombs and components for F-35A fighters, a rail freight contract for moving NATO forces, and an extension of Heron TP drone flights.",
+          "also_reported": []
+        },
+        {
+          "title": "Lockheed demonstrates drone swarm autonomy, guided test of potential Stinger replacement",
+          "link": "https://www.defensenews.com/industry/techwatch/2026/12/11/lockheed-demonstrates-drone-swarm-autonomy-guided-test-of-potential-stinger-replacement/",
+          "source": "Defense News",
+          "published": "2026-12-11T15:37:12+00:00",
+          "summary": "Lockheed Martin said one operator controlled a swarm of more than 30 drones using its Lion Swarm Autonomy software, which carried out autonomous target recognition, tracking and strikes. Separately, its QuadStar missile, competing to replace the Army's Stinger, completed a guided flight test. Both tests reflect US efforts to prepare for autonomous warfare and to counter a growing drone threat.",
+          "also_reported": []
+        },
+        {
+          "title": "Rheinmetall unveils missile vehicle for Germany’s revived Army air defense branch",
+          "link": "https://www.defensenews.com/global/europe/2026/12/11/rheinmetall-unveils-missile-vehicle-for-germanys-revived-army-air-defense-branch/",
+          "source": "Defense News",
+          "published": "2026-12-11T10:22:09+00:00",
+          "summary": "Rheinmetall unveiled a model of a Boxer-based vehicle carrying four IRIS-T SLS missiles at the ceremony re-establishing Germany's Army air defence branch, which was disbanded in 2012. A prototype is due by May 2029, and the vehicle is meant to work alongside the Skyranger 30 gun. Germany's defence chief said the initial order of 19 Skyranger vehicles would not suffice, and the article ties the rebuild to the drone threat shown in Ukraine.",
+          "also_reported": []
+        },
+        {
+          "title": "Australian factory gets first Naval Strike Missile order",
+          "link": "https://ukdefencejournal.org.uk/australian-factory-gets-first-naval-strike-missile-order/",
+          "source": "UK Defence Journal",
+          "published": "2026-12-11T16:00:56+00:00",
+          "summary": "Australia has placed an A$175 million order for Naval Strike Missiles, the first full-rate production work for Kongsberg's new factory at Williamtown, New South Wales. The plant will be the first outside Norway to build the missile. The Royal Navy also uses the missile as an interim Harpoon replacement on Type 23 and Type 45 warships.",
+          "also_reported": []
+        }
+      ]
+    }
+  ]
+}
