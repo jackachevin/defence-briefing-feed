@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-13",
+  "made_at": "2026-12-13T07:24+00:00",
+  "overview": "The sole story covers the UK's decision to send a significant new package of Storm Shadow cruise missiles to Ukraine, framed by the government as a response to Russian hybrid attacks across Europe. It also highlights questions about the sustainability of UK munitions stockpiles, now that new-build Storm Shadow production has been dropped. Funding has shifted to low-cost mass munitions and the Anglo-French-Italian Stratus programme. Parliamentary scrutiny and the role of the domestic defence industry, notably MBDA in Stevenage, are also prominent.",
+  "topics": [
+    {
+      "name": "Ukraine war",
+      "stories": [
+        {
+          "title": "Storm Shadow supply for Ukraine sustainable, says Streeting",
+          "link": "https://ukdefencejournal.org.uk/storm-shadow-supply-for-ukraine-sustainable-says-streeting/",
+          "source": "UK Defence Journal",
+          "published": "2026-12-12T09:00:14+00:00",
+          "summary": "Defence Secretary Wes Streeting told MPs that the Prime Minister has approved a significant new package of Storm Shadow cruise missiles for Ukraine, and that it can be sustained from British stockpiles. He declined to give numbers but offered the Opposition confidential briefings. The shadow Defence Secretary asked what would fill the gap, given the UK has stopped making new Storm Shadows. The Defence Investment Plan moves towards cheaper cruise missiles and the £1.4 billion Stratus programme, which raises questions about future long-range strike capacity.",
+          "also_reported": []
+        }
+      ]
+    },
+    {
+      "name": "Defence start-ups",
+      "stories": []
+    },
+    {
+      "name": "AI in defence",
+      "stories": []
+    },
+    {
+      "name": "Missile and drone warfare",
+      "stories": [
+        {
+          "title": "Storm Shadow supply for Ukraine sustainable, says Streeting",
+          "link": "https://ukdefencejournal.org.uk/storm-shadow-supply-for-ukraine-sustainable-says-streeting/",
+          "source": "UK Defence Journal",
+          "published": "2026-12-12T09:00:14+00:00",
+          "summary": "Defence Secretary Wes Streeting told MPs that the Prime Minister has approved a significant new package of Storm Shadow cruise missiles for Ukraine, and that it can be sustained from British stockpiles. He declined to give numbers but offered the Opposition confidential briefings. The shadow Defence Secretary asked what would fill the gap, given the UK has stopped making new Storm Shadows. The Defence Investment Plan moves towards cheaper cruise missiles and the £1.4 billion Stratus programme, which raises questions about future long-range strike capacity.",
+          "also_reported": []
+        }
+      ]
+    }
+  ]
+}
