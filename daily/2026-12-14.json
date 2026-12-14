@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-14",
+  "made_at": "2026-12-14T07:29+00:00",
+  "overview": "",
+  "topics": [
+    {
+      "name": "Ukraine war",
+      "stories": [
+        {
+          "title": "Russia set to step up hybrid attacks on NATO, UK spies say",
+          "link": "https://ukdefencejournal.org.uk/russia-set-to-step-up-hybrid-attacks-on-nato-uk-spies-say/",
+          "source": "UK Defence Journal",
+          "published": "2026-12-14T00:01:02+00:00",
+          "summary": "",
+          "also_reported": []
+        },
+        {
+          "title": "Military aid tasks top a hundred since start of last year",
+          "link": "https://ukdefencejournal.org.uk/military-aid-tasks-top-a-hundred-since-start-of-last-year/",
+          "source": "UK Defence Journal",
+          "published": "2026-12-13T12:10:59+00:00",
+          "summary": "",
+          "also_reported": []
+        },
+        {
+          "title": "Burnham will call out Putin if he joins G20 via video",
+          "link": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "published": "2026-12-14T01:18:38+00:00",
+          "summary": "",
+          "also_reported": []
+        },
+        {
+          "title": "The Papers: 'I will call out Putin' and 'Kane hits target'",
+          "link": "https://www.bbc.co.uk/news/articles/cqx2xz0l9e0xo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "published": "2026-12-14T06:30:51+00:00",
+          "summary": "",
+          "also_reported": []
+        },
+        {
+          "title": "Nigeria ranks world's second-deadliest conflict zone after Ukraine",
+          "link": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "published": "2026-12-14T06:38:01+00:00",
+          "summary": "",
+          "also_reported": []
+        }
+      ]
+    },
+    {
+      "name": "Defence start-ups",
+      "stories": []
+    },
+    {
+      "name": "AI in defence",
+      "stories": [
+        {
+          "title": "Anthropic boss says 'we don't know how' AI models work",
+          "link": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "published": "2026-12-14T04:45:19+00:00",
+          "summary": "",
+          "also_reported": []
+        }
+      ]
+    },
+    {
+      "name": "Missile and drone warfare",
+      "stories": []
+    }
+  ]
+}
