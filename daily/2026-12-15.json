@@ -1,0 +1,138 @@
+{
+  "date": "2026-12-15",
+  "made_at": "2026-12-15T07:10+00:00",
+  "overview": "",
+  "topics": [
+    {
+      "name": "Ukraine war",
+      "stories": [
+        {
+          "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+          "link": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "published": "2026-12-15T04:15:13+00:00",
+          "summary": "",
+          "also_reported": []
+        },
+        {
+          "title": "Chris Mason: Burnham and Johnson in row over UK's position on Ukraine",
+          "link": "https://www.bbc.co.uk/news/articles/cky86z8jyp3zo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "published": "2026-12-15T05:50:23+00:00",
+          "summary": "",
+          "also_reported": []
+        },
+        {
+          "title": "The Papers: 'Burnham challenges Putin' and 'New war plan'",
+          "link": "https://www.bbc.co.uk/news/articles/c6pv9egmx3n8o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "published": "2026-12-15T05:40:31+00:00",
+          "summary": "",
+          "also_reported": []
+        },
+        {
+          "title": "Russia confirms Christmas and New Year ceasefires in Ukraine",
+          "link": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "published": "2026-12-14T16:23:19+00:00",
+          "summary": "",
+          "also_reported": []
+        },
+        {
+          "title": "Ukrainian man jailed for Islamophobic attacks on east London mosques",
+          "link": "https://www.bbc.co.uk/news/articles/c63egqxd358no?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "published": "2026-12-14T16:49:10+00:00",
+          "summary": "",
+          "also_reported": []
+        },
+        {
+          "title": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
+          "link": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "published": "2026-12-14T18:06:30+00:00",
+          "summary": "",
+          "also_reported": []
+        }
+      ]
+    },
+    {
+      "name": "Defence start-ups",
+      "stories": []
+    },
+    {
+      "name": "AI in defence",
+      "stories": [
+        {
+          "title": "PACOM, state of Hawaii using AI to detect potential biothreats",
+          "link": "https://www.defenseone.com/threats/2026/12/pacom-state-hawaii-using-ai-detect-potential-biothreats/417779/",
+          "source": "Defense One - All Content",
+          "published": "2026-12-14T21:40:22+00:00",
+          "summary": "",
+          "also_reported": []
+        }
+      ]
+    },
+    {
+      "name": "Missile and drone warfare",
+      "stories": [
+        {
+          "title": "USAF Accelerating 1,000-Mile-Range Air-To-Air Missile Program",
+          "link": "https://www.twz.com/air/usaf-accelerating-1000-mile-range-air-to-air-missile-program",
+          "source": "TWZ",
+          "published": "2026-12-14T23:38:11+00:00",
+          "summary": "",
+          "also_reported": []
+        },
+        {
+          "title": "F-15EX Ordered FQ-44 To Fire AIM-120 At Live Target In Major Milestone For CCA Drone Program",
+          "link": "https://www.twz.com/air/f-15ex-ordered-fq-44-to-fire-aim-120-at-live-target-in-major-milestone-for-cca-drone-program",
+          "source": "TWZ",
+          "published": "2026-12-14T18:42:13+00:00",
+          "summary": "",
+          "also_reported": []
+        },
+        {
+          "title": "Stealth jets, robots and combat drones headline splashy Chinese air show",
+          "link": "https://www.defensenews.com/video/2026/12/14/stealth-jets-robots-and-combat-drones-headline-splashy-chinese-air-show/",
+          "source": "Defense News",
+          "published": "2026-12-14T18:36:20+00:00",
+          "summary": "",
+          "also_reported": []
+        },
+        {
+          "title": "China shows stealth jets, copters, drones at in-your-face air show for the world",
+          "link": "https://www.defensenews.com/global/asia-pacific/2026/12/14/china-shows-stealth-jets-copters-drones-at-in-your-face-air-show-for-the-world/",
+          "source": "Defense News",
+          "published": "2026-12-14T11:34:35+00:00",
+          "summary": "",
+          "also_reported": []
+        },
+        {
+          "title": "Storm Shadow new build money moved to cheap munitions",
+          "link": "https://ukdefencejournal.org.uk/storm-shadow-new-build-money-moved-to-cheap-munitions/",
+          "source": "UK Defence Journal",
+          "published": "2026-12-14T22:00:04+00:00",
+          "summary": "",
+          "also_reported": []
+        },
+        {
+          "title": "Russian missiles woke UK defence chief on visit to Poland",
+          "link": "https://ukdefencejournal.org.uk/russian-missiles-woke-uk-defence-chief-on-visit-to-poland/",
+          "source": "UK Defence Journal",
+          "published": "2026-12-14T20:40:44+00:00",
+          "summary": "",
+          "also_reported": []
+        },
+        {
+          "title": "New powers to detect, deter and defeat hostile drones",
+          "link": "https://www.gov.uk/government/news/new-powers-to-detect-deter-and-defeat-hostile-drones",
+          "source": "Ministry of Defence - Activity on GOV.UK",
+          "published": "2026-12-14T16:11:59+00:00",
+          "summary": "",
+          "also_reported": []
+        }
+      ]
+    }
+  ]
+}
