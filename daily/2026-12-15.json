@@ -1,57 +1,54 @@
 {
   "date": "2026-12-15",
-  "made_at": "2026-12-15T07:10+00:00",
-  "overview": "",
+  "made_at": "2026-12-15T20:09+00:00",
+  "overview": "Russia's war in Ukraine dominates, from a heavier Geran-5K jet drone reportedly tested on the Antonivskyi Bridge to the largest prisoner exchange of the war. It also shapes the UK's force planning for Estonia and Ukraine and the first attributed Russian state cyber attack on Britain's energy sector. Air and missile defence feature strongly: a €2.42 billion Patriot GEM-T order for four European nations, Turkey's reported deal to give up its S-400s to regain F-35 access, and a US Air Force push for a 1,000-nautical-mile air-to-air missile. Drone proliferation and its human and security effects recur, including Chinese Wing Loong III drones in Ethiopia, drone sightings near RAF bases and MoD research into moral injury among drone crews. AI is also entering defence and security work, from Pacific Command's biothreat monitoring pilot to US efforts to replace encryption that AI research has exposed as vulnerable.",
   "topics": [
     {
       "name": "Ukraine war",
       "stories": [
         {
-          "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
-          "link": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "published": "2026-12-15T04:15:13+00:00",
-          "summary": "",
+          "title": "Russia’s New Geran-5K “Pelargonia” Heavy-Warhead Jet Drone Reportedly Used Against Kherson Bridge",
+          "link": "https://www.twz.com/air/russias-new-geran-5k-pelargonia-heavy-warhead-jet-drone-reportedly-used-against-kherson-bridge",
+          "source": "TWZ",
+          "published": "2026-12-15T18:56:34+00:00",
+          "summary": "Russia appears to have fielded the Geran-5K 'Pelargonia', a larger-winged variant of its jet-powered Geran-5 one-way attack drone. It reportedly carries a 200 kg warhead, more than double the baseline version's, and was reportedly tested against the already-destroyed Antonivskyi Bridge near Kherson. The variant is part of Russia's growing family of jet-powered Shahed descendants, backed by expanding launch infrastructure, which are increasingly hard for Ukrainian air defences to counter.",
           "also_reported": []
         },
         {
-          "title": "Chris Mason: Burnham and Johnson in row over UK's position on Ukraine",
-          "link": "https://www.bbc.co.uk/news/articles/cky86z8jyp3zo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "published": "2026-12-15T05:50:23+00:00",
-          "summary": "",
+          "title": "UK having brigades in both Estonia and Ukraine ‘difficult’",
+          "link": "https://ukdefencejournal.org.uk/uk-having-brigades-in-both-estonia-and-ukraine-difficult/",
+          "source": "UK Defence Journal",
+          "published": "2026-12-15T17:25:45+00:00",
+          "summary": "Chief of the Defence Staff Sir Richard Knighton told the Defence Committee that sustaining British brigades in both Estonia and Ukraine at the same time would be difficult with today's force structure. He stressed this is not what is planned. Any UK force in Ukraine would depend on negotiations between Ukraine, Russia, the US and Europe, while UK troop numbers in Estonia are due to rise to about 1,200 from April 2027.",
           "also_reported": []
         },
         {
-          "title": "The Papers: 'Burnham challenges Putin' and 'New war plan'",
-          "link": "https://www.bbc.co.uk/news/articles/c6pv9egmx3n8o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "published": "2026-12-15T05:40:31+00:00",
-          "summary": "",
+          "title": "Russia’s first attributed cyber attack on UK hit energy sector",
+          "link": "https://ukdefencejournal.org.uk/russias-first-attributed-cyber-attack-on-uk-hit-energy-sector/",
+          "source": "UK Defence Journal",
+          "published": "2026-12-15T13:30:11+00:00",
+          "summary": "The UK, alongside Poland, has attributed a June cyber attack on a British energy sector target to Russia's FSB Centre 16 and sanctioned the unit. It is the first known Russian state cyber attack of its kind on the UK. The government said the impact was limited but framed the attack as part of Russia's hybrid campaign against countries supporting Ukraine.",
           "also_reported": []
         },
         {
-          "title": "Russia confirms Christmas and New Year ceasefires in Ukraine",
-          "link": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss",
+          "title": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
+          "link": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss",
           "source": "BBC News",
-          "published": "2026-12-14T16:23:19+00:00",
-          "summary": "",
-          "also_reported": []
+          "published": "2026-12-15T17:42:03+00:00",
+          "summary": "Around 1,000 prisoners were exchanged between Ukraine and Russia on Tuesday, with more swaps expected in the coming days.",
+          "also_reported": [
+            {
+              "source": "BBC News",
+              "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
         },
         {
-          "title": "Ukrainian man jailed for Islamophobic attacks on east London mosques",
-          "link": "https://www.bbc.co.uk/news/articles/c63egqxd358no?at_medium=RSS&at_campaign=rss",
+          "title": "Burnham insists UK stance on Russia over Ukraine unchanged after 'strategic defeat' row",
+          "link": "https://www.bbc.co.uk/news/articles/c6wy4rxn0141o?at_medium=RSS&at_campaign=rss",
           "source": "BBC News",
-          "published": "2026-12-14T16:49:10+00:00",
-          "summary": "",
-          "also_reported": []
-        },
-        {
-          "title": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
-          "link": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "published": "2026-12-14T18:06:30+00:00",
-          "summary": "",
+          "published": "2026-12-15T17:00:53+00:00",
+          "summary": "Prime Minister Andy Burnham insists the UK's stance on Russia over Ukraine is unchanged. This follows criticism from Boris Johnson over Burnham's remark that Britain does not seek Russia's 'strategic defeat'.",
           "also_reported": []
         }
       ]
@@ -64,11 +61,19 @@
       "name": "AI in defence",
       "stories": [
         {
+          "title": "DHS hunts aging encryption as AI advances rattle officials",
+          "link": "https://www.defenseone.com/threats/2026/12/dhs-intelligence-arm-hunts-aging-encryption-ai-advances-rattle-officials/417798/",
+          "source": "Defense One - All Content",
+          "published": "2026-12-15T16:00:00+00:00",
+          "summary": "The DHS Office of Intelligence and Analysis has asked vendors how they would find and replace ageing RSA and ECC encryption with quantum-resistant protections. The request comes after the NSA urged military and intelligence operators to move faster on post-quantum cryptography. It also follows disclosures that OpenAI and Anthropic models found weaknesses in current cryptographic standards, adding urgency to the shift.",
+          "also_reported": []
+        },
+        {
           "title": "PACOM, state of Hawaii using AI to detect potential biothreats",
           "link": "https://www.defenseone.com/threats/2026/12/pacom-state-hawaii-using-ai-detect-potential-biothreats/417779/",
           "source": "Defense One - All Content",
           "published": "2026-12-14T21:40:22+00:00",
-          "summary": "",
+          "summary": "US Pacific Command and Hawaii's governor's office are piloting a programme that uses AI tools to monitor air and wastewater for pathogens as a biodefence measure. Officials say it was not prompted by a specific threat, and the information-sharing agreement has not yet been signed. Admiral Paparo also said a potential conflict with China over Taiwan is PACOM's main concern.",
           "also_reported": []
         }
       ]
@@ -77,59 +82,59 @@
       "name": "Missile and drone warfare",
       "stories": [
         {
+          "title": "Russia’s New Geran-5K “Pelargonia” Heavy-Warhead Jet Drone Reportedly Used Against Kherson Bridge",
+          "link": "https://www.twz.com/air/russias-new-geran-5k-pelargonia-heavy-warhead-jet-drone-reportedly-used-against-kherson-bridge",
+          "source": "TWZ",
+          "published": "2026-12-15T18:56:34+00:00",
+          "summary": "Russia appears to have fielded the Geran-5K 'Pelargonia', a larger-winged variant of its jet-powered Geran-5 one-way attack drone. It reportedly carries a 200 kg warhead, more than double the baseline version's, and was reportedly tested against the already-destroyed Antonivskyi Bridge near Kherson. The variant is part of Russia's growing family of jet-powered Shahed descendants, backed by expanding launch infrastructure, which are increasingly hard for Ukrainian air defences to counter.",
+          "also_reported": []
+        },
+        {
           "title": "USAF Accelerating 1,000-Mile-Range Air-To-Air Missile Program",
           "link": "https://www.twz.com/air/usaf-accelerating-1000-mile-range-air-to-air-missile-program",
           "source": "TWZ",
           "published": "2026-12-14T23:38:11+00:00",
-          "summary": "",
+          "summary": "The US Air Force is holding an industry day in February 2027 to widen the pool of suppliers for its Air Force Long Range Weapon. The planned air-to-air missile must reach at least 1,000 nautical miles, and an Increment 2 phase has now been disclosed. Its stated interests in high-temperature structures, GPS-independent navigation and passive RF sensing point to a fast, extreme-range weapon able to target tankers and early warning aircraft from beyond enemy air defences.",
           "also_reported": []
         },
         {
-          "title": "F-15EX Ordered FQ-44 To Fire AIM-120 At Live Target In Major Milestone For CCA Drone Program",
-          "link": "https://www.twz.com/air/f-15ex-ordered-fq-44-to-fire-aim-120-at-live-target-in-major-milestone-for-cca-drone-program",
-          "source": "TWZ",
-          "published": "2026-12-14T18:42:13+00:00",
-          "summary": "",
-          "also_reported": []
-        },
-        {
-          "title": "Stealth jets, robots and combat drones headline splashy Chinese air show",
-          "link": "https://www.defensenews.com/video/2026/12/14/stealth-jets-robots-and-combat-drones-headline-splashy-chinese-air-show/",
+          "title": "Chinese-made Wing Loong III combat drones spotted at Ethiopian air base",
+          "link": "https://www.defensenews.com/global/asia-pacific/2026/12/15/chinese-made-wing-loong-iii-combat-drones-spotted-at-ethiopian-air-base/",
           "source": "Defense News",
-          "published": "2026-12-14T18:36:20+00:00",
-          "summary": "",
+          "published": "2026-12-15T16:43:53+00:00",
+          "summary": "Commercial satellite imagery from 29 November shows two Chinese-made Wing Loong III combat drones at Ethiopia's main air base. This makes Ethiopia the first known operator outside China. The satellite-controlled drone has a reported 10,000 km range, and its arrival adds to concerns about drone use in Ethiopia's conflicts.",
           "also_reported": []
         },
         {
-          "title": "China shows stealth jets, copters, drones at in-your-face air show for the world",
-          "link": "https://www.defensenews.com/global/asia-pacific/2026/12/14/china-shows-stealth-jets-copters-drones-at-in-your-face-air-show-for-the-world/",
+          "title": "Four European nations order Patriot interceptors worth $2.6 billion made in Bavaria",
+          "link": "https://www.defensenews.com/global/europe/2026/12/15/four-european-nations-order-patriot-interceptors-worth-2-6-billion-made-in-bavaria/",
           "source": "Defense News",
-          "published": "2026-12-14T11:34:35+00:00",
-          "summary": "",
+          "published": "2026-12-15T09:43:30+00:00",
+          "summary": "The NATO Support and Procurement Agency has awarded COMLOG, a Raytheon–MBDA Deutschland joint venture, a €2.42 billion contract for Patriot GEM-T interceptors for Germany, the Netherlands, Spain and Sweden. The missiles will be built in Schrobenhausen, Bavaria, under a new five-year framework agreement. The deal expands European production capacity but highlights Europe's continued reliance on an American-designed air defence system.",
           "also_reported": []
         },
         {
-          "title": "Storm Shadow new build money moved to cheap munitions",
-          "link": "https://ukdefencejournal.org.uk/storm-shadow-new-build-money-moved-to-cheap-munitions/",
+          "title": "Trump says Turkey made a deal to get rid of Russian S-400 missile defenses",
+          "link": "https://www.defensenews.com/air/2026/12/15/trump-says-turkey-made-a-deal-to-get-rid-of-russian-s-400-missile-defenses/",
+          "source": "Defense News",
+          "published": "2026-12-15T08:52:47+00:00",
+          "summary": "President Trump said Turkey has made a deal to get rid of its Russian S-400 air defence systems, which could clear the way for US F-35 sales to Ankara. He did not say where the systems would go. Bloomberg reported a transfer to Indonesia, but Jakarta said it has no plans to acquire them.",
+          "also_reported": []
+        },
+        {
+          "title": "Reported drone was probably an F-15, says CDS",
+          "link": "https://ukdefencejournal.org.uk/reported-drone-was-probably-an-f-15-says-cds/",
           "source": "UK Defence Journal",
-          "published": "2026-12-14T22:00:04+00:00",
-          "summary": "",
+          "published": "2026-12-15T17:23:56+00:00",
+          "summary": "Sir Richard Knighton told MPs that a police helicopter pilot's report of being overtaken by a drone was almost certainly a US F-15 from RAF Lakenheath. He argued that drone sightings tend to be over-reported. He said he was unaware of any of the roughly 340 drone incidents cited by MPs for 2026 being attributed to hostile state surveillance or probing.",
           "also_reported": []
         },
         {
-          "title": "Russian missiles woke UK defence chief on visit to Poland",
-          "link": "https://ukdefencejournal.org.uk/russian-missiles-woke-uk-defence-chief-on-visit-to-poland/",
+          "title": "UK studies moral injury among drone operators",
+          "link": "https://ukdefencejournal.org.uk/uk-studies-moral-injury-among-drone-operators/",
           "source": "UK Defence Journal",
-          "published": "2026-12-14T20:40:44+00:00",
-          "summary": "",
-          "also_reported": []
-        },
-        {
-          "title": "New powers to detect, deter and defeat hostile drones",
-          "link": "https://www.gov.uk/government/news/new-powers-to-detect-deter-and-defeat-hostile-drones",
-          "source": "Ministry of Defence - Activity on GOV.UK",
-          "published": "2026-12-14T16:11:59+00:00",
-          "summary": "",
+          "published": "2026-12-15T14:00:31+00:00",
+          "summary": "The MoD has told Parliament that a dedicated research programme into the wellbeing of remotely piloted aircraft personnel, including moral injury, is under way. Its findings will inform future prevention and support measures. This matters because UK plans for a much larger uncrewed fleet will increase the number of drone operators.",
           "also_reported": []
         }
       ]
