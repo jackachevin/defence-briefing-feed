@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-16",
+  "made_at": "2026-12-16T06:05+00:00",
+  "overview": "Uncrewed systems feature prominently: the US Navy is considering medium drone boats to ease the strain of its costly Strait of Hormuz blockade, Russia appears to have fielded a heavier-warhead jet-powered Geran-5 variant, and Ethiopia has become the first known export operator of China's Wing Loong III combat drone. Air and missile defence is also in focus, with four European nations ordering Patriot GEM-T interceptors to be built in Bavaria and President Trump claiming Turkey has agreed a deal to give up its Russian S-400s, which could clear the way for F-35 sales. On Ukraine, the UK Chief of the Defence Staff told MPs that a peace deal could bring peak Russian threat to the Baltic, and that sustaining brigades in both Estonia and Ukraine would be difficult with today's force structure. Meanwhile, the war dominated a divided G20 summit, and Russia and Ukraine began their largest prisoner exchange of the war. Separately, AI-driven discoveries of cryptographic weaknesses are adding urgency to US government efforts to adopt quantum-resistant encryption.",
+  "topics": [
+    {
+      "name": "Ukraine war",
+      "stories": [
+        {
+          "title": "Russia’s New Geran-5K “Pelargonia” Heavy-Warhead Jet Drone Reportedly Used Against Kherson Bridge",
+          "link": "https://www.twz.com/air/russias-new-geran-5k-pelargonia-heavy-warhead-jet-drone-reportedly-used-against-kherson-bridge",
+          "source": "TWZ",
+          "published": "2026-12-15T18:56:34+00:00",
+          "summary": "Russia appears to have fielded the Geran-5K 'Pelargonia', a jet-powered one-way attack drone with a larger wingspan and a reported 200kg warhead, more than twice that of the baseline Geran-5. It was reportedly tested against the already-destroyed Antonivskyi Bridge near Kherson. The variant reflects Moscow's expanding family of faster, jet-powered Shahed descendants, which are harder for Ukrainian air defences to counter.",
+          "also_reported": []
+        },
+        {
+          "title": "Ukraine peace deal would bring peak Russian threat",
+          "link": "https://ukdefencejournal.org.uk/ukraine-peace-deal-would-bring-peak-russian-threat/",
+          "source": "UK Defence Journal",
+          "published": "2026-12-15T20:45:35+00:00",
+          "summary": "Chief of the Defence Staff Sir Richard Knighton told the Defence Committee that the peak near-term Russian threat would come if a Ukraine peace deal freed Moscow to move battle-hardened forces to the Baltic border. He said the risk is lower now because Russia is fixed and bleeding in Ukraine, giving the UK time to build readiness. He described the Defence Secretary's '1,000 days' warning as solid but not inviolable.",
+          "also_reported": []
+        },
+        {
+          "title": "UK having brigades in both Estonia and Ukraine ‘difficult’",
+          "link": "https://ukdefencejournal.org.uk/uk-having-brigades-in-both-estonia-and-ukraine-difficult/",
+          "source": "UK Defence Journal",
+          "published": "2026-12-15T17:25:45+00:00",
+          "summary": "Sir Richard Knighton told MPs that sustaining a British brigade in Estonia and another in Ukraine simultaneously would be difficult with the current force structure. He said 4 Brigade is assigned to Estonia and 7 Brigade would deploy to Ukraine if needed, with the details subject to peace negotiations. The evidence highlights the stretch on British land forces as UK troop numbers in Estonia are set to rise from April 2027.",
+          "also_reported": []
+        },
+        {
+          "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+          "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "published": "2026-12-16T05:53:15+00:00",
+          "summary": "Trump closed the G20 summit at his Miami golf resort by saying Putin wants a deal but Zelensky does not. The war in Ukraine dominated the two-day summit, which made little progress on AI regulation.",
+          "also_reported": [
+            {
+              "source": "BBC News",
+              "link": "https://www.bbc.co.uk/news/articles/cmn80wx6p4x6o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "BBC News",
+              "link": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "title": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
+          "link": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "published": "2026-12-15T17:42:03+00:00",
+          "summary": "Around 1,000 prisoners were exchanged between Ukraine and Russia on Tuesday, with more swaps expected in the coming days.",
+          "also_reported": [
+            {
+              "source": "BBC News",
+              "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Defence start-ups",
+      "stories": []
+    },
+    {
+      "name": "AI in defence",
+      "stories": [
+        {
+          "title": "DHS hunts aging encryption as AI advances rattle officials",
+          "link": "https://www.defenseone.com/threats/2026/12/dhs-intelligence-arm-hunts-aging-encryption-ai-advances-rattle-officials/417798/",
+          "source": "Defense One - All Content",
+          "published": "2026-12-15T16:00:00+00:00",
+          "summary": "The US DHS intelligence office has asked vendors how they would find ageing RSA and ECC encryption across its networks and replace it with quantum-resistant protections. The request follows an NSA advisory urging military and intelligence systems to adopt post-quantum standards faster. It also comes after OpenAI and Anthropic disclosed that unreleased AI models had found weaknesses in cryptographic maths, possibly exploitable without a quantum computer.",
+          "also_reported": []
+        }
+      ]
+    },
+    {
+      "name": "Missile and drone warfare",
+      "stories": [
+        {
+          "title": "Medium Uncrewed Surface Vessels Could Replace Crewed Ships For Iran Blockade, Acting Navy Secretary Claims",
+          "link": "https://www.twz.com/sea/medium-uncrewed-surface-vessels-could-replace-crewed-ships-for-iran-blockade-acting-navy-secretary-claims",
+          "source": "TWZ",
+          "published": "2026-12-15T22:53:16+00:00",
+          "summary": "Acting US Navy Secretary Hung Cao said medium uncrewed surface vessels could more than halve the number of destroyers needed to sustain the Strait of Hormuz blockade against Iran, cutting the requirement from 15 to seven. However, operational MUSVs will not enter service until late FY2027 at the earliest, and the Chief of Naval Operations put the blockade's extra cost at $6-7 billion. The comments highlight both the strain the blockade is placing on the fleet and the Navy's growing reliance on drone boats for strike, ISR and rescue missions.",
+          "also_reported": []
+        },
+        {
+          "title": "Russia’s New Geran-5K “Pelargonia” Heavy-Warhead Jet Drone Reportedly Used Against Kherson Bridge",
+          "link": "https://www.twz.com/air/russias-new-geran-5k-pelargonia-heavy-warhead-jet-drone-reportedly-used-against-kherson-bridge",
+          "source": "TWZ",
+          "published": "2026-12-15T18:56:34+00:00",
+          "summary": "Russia appears to have fielded the Geran-5K 'Pelargonia', a jet-powered one-way attack drone with a larger wingspan and a reported 200kg warhead, more than twice that of the baseline Geran-5. It was reportedly tested against the already-destroyed Antonivskyi Bridge near Kherson. The variant reflects Moscow's expanding family of faster, jet-powered Shahed descendants, which are harder for Ukrainian air defences to counter.",
+          "also_reported": []
+        },
+        {
+          "title": "Chinese-made Wing Loong III combat drones spotted at Ethiopian air base",
+          "link": "https://www.defensenews.com/global/asia-pacific/2026/12/15/chinese-made-wing-loong-iii-combat-drones-spotted-at-ethiopian-air-base/",
+          "source": "Defense News",
+          "published": "2026-12-15T16:43:53+00:00",
+          "summary": "Satellite imagery from 29 November showed two Chinese-made Wing Loong III combat drones at Ethiopia's main air force base. This makes Ethiopia the first known operator of the type outside China. The satellite-controlled drone has a reported 10,000km range and a much larger payload than earlier versions, and its arrival adds to concerns over drone use in Ethiopia's conflicts.",
+          "also_reported": []
+        },
+        {
+          "title": "Four European nations order Patriot interceptors worth $2.6 billion made in Bavaria",
+          "link": "https://www.defensenews.com/global/europe/2026/12/15/four-european-nations-order-patriot-interceptors-worth-2-6-billion-made-in-bavaria/",
+          "source": "Defense News",
+          "published": "2026-12-15T09:43:30+00:00",
+          "summary": "NATO's procurement agency awarded COMLOG, a Raytheon-MBDA Deutschland joint venture, a €2.42 billion contract for Patriot GEM-T interceptors for Germany, the Netherlands, Spain and Sweden. The missiles will be built in Schrobenhausen, Bavaria, under a new five-year framework agreement. The deal boosts European production capacity but underlines Europe's continued reliance on an American-designed air defence system.",
+          "also_reported": []
+        },
+        {
+          "title": "Trump says Turkey made a deal to get rid of Russian S-400 missile defenses",
+          "link": "https://www.defensenews.com/air/2026/12/15/trump-says-turkey-made-a-deal-to-get-rid-of-russian-s-400-missile-defenses/",
+          "source": "Defense News",
+          "published": "2026-12-15T08:52:47+00:00",
+          "summary": "President Trump said Turkey has made a deal to get rid of its Russian S-400 air defence systems, potentially clearing the way for US sales of F-35 jets to Ankara. He did not say where the systems would go; Bloomberg reported Indonesia as the destination, but Jakarta denied any plans to acquire them. The issue has strained US-Turkish defence ties since 2019 and triggered sanctions on the NATO ally.",
+          "also_reported": []
+        }
+      ]
+    }
+  ]
+}
