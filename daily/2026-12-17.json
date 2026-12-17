@@ -1,0 +1,132 @@
+{
+  "date": "2026-12-17",
+  "made_at": "2026-12-17T06:08+00:00",
+  "overview": "Drones and affordable precision weapons dominate the day. The Pentagon is expanding its Drone Dominance programme into eight categories, General Atomics plans to restart MQ-9 Reaper production after heavy combat losses, and Ursa Major has flight-tested a lower-cost hypersonic missile. On Ukraine, peace diplomacy around the G20 summit in Miami has exposed tension between Zelensky and Trump. The largest prisoner-of-war exchange of the war has taken place, while Ukraine warns that US Patriot interceptor deliveries have stopped. The UK Chief of the Defence Staff, Sir Richard Knighton, highlighted the deepening alignment between Russia, China, Iran and North Korea and warned that Russia will step up pressure in 2027. Shorter items cover Russian espionage and subversion, and the US Army's use of AI in munitions logistics.",
+  "topics": [
+    {
+      "name": "Ukraine war",
+      "stories": [
+        {
+          "title": "Zelenskyy says he would be willing to step down if Russia ends the war",
+          "link": "https://www.defensenews.com/global/europe/2026/12/16/zelenskyy-says-he-would-be-willing-to-step-down-if-russia-ends-the-war/",
+          "source": "Defense News",
+          "published": "2026-12-16T10:37:40+00:00",
+          "summary": "Zelensky said he would step down and not seek re-election if that would end the war, accusing Putin of raising legitimacy questions to avoid peace talks. He said the US has supplied no Patriot interceptors since September and that NASAMS deliveries have been delayed, while Ukraine refuses to cede the rest of Donbas. He offered to freeze the conflict on the current front line, and said Russia's main goal remains the rest of Donetsk.",
+          "also_reported": []
+        },
+        {
+          "title": "North Korea sent sixteen thousand troops to Putin, CDS says",
+          "link": "https://ukdefencejournal.org.uk/north-korea-sent-sixteen-thousand-troops-to-putin-cds-says/",
+          "source": "UK Defence Journal",
+          "published": "2026-12-16T14:00:14+00:00",
+          "summary": "The Chief of the Defence Staff, Sir Richard Knighton, said North Korea has sent an estimated 16,000 troops to fight for Russia in exchange for technology and cash. He described growing military cooperation between Russia, China, Iran and North Korea, including on drones and ballistic missiles. He also cited a Joint Intelligence Committee assessment that Putin will highly likely intensify pressure on Ukraine in 2027.",
+          "also_reported": []
+        },
+        {
+          "title": "Russia almost certainly does not want NATO war, CDS says",
+          "link": "https://ukdefencejournal.org.uk/russia-almost-certainly-does-not-want-nato-war-cds-says/",
+          "source": "UK Defence Journal",
+          "published": "2026-12-16T13:00:18+00:00",
+          "summary": "In his RUSI lecture, Sir Richard Knighton said British intelligence assesses that Russia almost certainly does not want war with NATO. He nonetheless warned of more missile attacks on Ukraine and more sub-threshold activity against NATO states. He argued that the escalation shows pressure on Putin is working.",
+          "also_reported": []
+        },
+        {
+          "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
+          "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "published": "2026-12-17T05:13:55+00:00",
+          "summary": "Zelensky called Trump's G20 remark that Ukraine does not want a peace deal 'nonsense', saying it showed Trump was 'taking Russia's side'.",
+          "also_reported": []
+        },
+        {
+          "title": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
+          "link": "https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "published": "2026-12-17T00:30:57+00:00",
+          "summary": "Ukrainian police say around 60 soldiers have been poisoned by vulnerable girls groomed by Russia, and some of the suspects are children.",
+          "also_reported": []
+        },
+        {
+          "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+          "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "published": "2026-12-16T14:22:58+00:00",
+          "summary": "More than 2,000 prisoners of war were exchanged in Belarus, the largest swap since the start of Russia's war. US envoys Kushner and Witkoff attended.",
+          "also_reported": []
+        },
+        {
+          "title": "Latvian security guard jailed for spying for Russia",
+          "link": "https://www.bbc.co.uk/news/articles/cmg46747990qo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "published": "2026-12-16T22:15:30+00:00",
+          "summary": "A Latvian security guard, Igors Andrejevs, has been jailed for eight years for spying for Russia. He gathered information on Ukraine supporters and on border defences.",
+          "also_reported": []
+        }
+      ]
+    },
+    {
+      "name": "Defence start-ups",
+      "stories": []
+    },
+    {
+      "name": "AI in defence",
+      "stories": [
+        {
+          "title": "Army’s new munitions tracker uses AI to forecast usage, solve problems",
+          "link": "https://www.defenseone.com/technology/2026/12/armys-new-munitions-tracker-uses-ai-forecast-usage-solve-problems/417852/",
+          "source": "Defense One - All Content",
+          "published": "2026-12-17T03:26:24+00:00",
+          "summary": "The US Army has fielded TACTMIS, a new munitions management system built by Appian, to replace a 20-year-old tracker. It forecasts usage, calculates requirements and handles munitions requests, and includes an AI assistant for user support. The system went live with basic functions in August and is being improved iteratively based on feedback from units.",
+          "also_reported": []
+        }
+      ]
+    },
+    {
+      "name": "Missile and drone warfare",
+      "stories": [
+        {
+          "title": "Ursa Major’s Bid For A $3 Million Hypersonic Missile Gets Another Flight Test",
+          "link": "https://www.twz.com/land/ursa-majors-bid-for-a-3-million-hypersonic-missile-gets-another-flight-test",
+          "source": "TWZ",
+          "published": "2026-12-16T19:00:22+00:00",
+          "summary": "Ursa Major carried out a third self-funded demonstration flight of its HAVOC hypersonic missile from NASA's Wallops Island on 8 December, though no speed or duration data has been released. HAVOC is designed to cost about $3 million per round, in line with advanced cruise missiles, and uses a restartable, throttleable non-cryogenic liquid engine. It matters because affordable hypersonics could be produced in large numbers, unlike today's very expensive designs.",
+          "also_reported": []
+        },
+        {
+          "title": "Hegseth’s ‘Elite 8’ to expand Pentagon ‘Drone Dominance’ program",
+          "link": "https://www.defensenews.com/unmanned/2026/12/16/hegseths-elite-8-to-expand-pentagon-drone-dominance-program/",
+          "source": "Defense News",
+          "published": "2026-12-16T20:10:17+00:00",
+          "summary": "Pete Hegseth announced that the Pentagon's Drone Dominance programme will expand into eight categories, dubbed the 'Elite 8'. These include strike drones, drone boats, ground drones and counter-drone systems, with counter-drone work taking the largest projected share at $4.9 billion. Funding depends on Congress, which has not passed the 2027 budget, and the bill authorising a new Autonomous Warfare Command has stalled.",
+          "also_reported": [
+            {
+              "source": "C4ISRNet",
+              "link": "https://www.c4isrnet.com/battlefield-tech/2026/12/16/hegseths-elite-8-to-expand-pentagon-drone-dominance-program/"
+            }
+          ]
+        },
+        {
+          "title": "General Atomics to spend around $600 million to resume Reaper drone production",
+          "link": "https://www.defensenews.com/industry/techwatch/2026/12/16/general-atomics-to-spend-around-600-million-to-resume-reaper-drone-production/",
+          "source": "Defense News",
+          "published": "2026-12-16T17:07:49+00:00",
+          "summary": "General Atomics plans to spend about $600 million to restart MQ-9A Reaper production in San Diego, according to a document seen by Reuters. The move follows the loss of up to 40 USAF Reapers since late February, including in the Iran war, which is roughly a quarter of the airworthy fleet. The production line, which also supplied the UK and other allies, had closed in 2025.",
+          "also_reported": [
+            {
+              "source": "C4ISRNet",
+              "link": "https://www.c4isrnet.com/battlefield-tech/2026/12/16/general-atomics-to-spend-around-600-million-to-resume-reaper-drone-production/"
+            }
+          ]
+        },
+        {
+          "title": "Global Ordnance Holdings acquires AG3 Labs to expand US drone production",
+          "link": "https://www.army-technology.com/news/global-ordnance-holdings-ag3-labs/",
+          "source": "Army Technology",
+          "published": "2026-12-16T12:30:34+00:00",
+          "summary": "Global Ordnance Holdings has acquired AG3 Labs, adding in-house drone manufacturing and swarm-management capabilities to its uncrewed systems business.",
+          "also_reported": []
+        }
+      ]
+    }
+  ]
+}
