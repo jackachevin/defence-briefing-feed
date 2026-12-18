@@ -1,0 +1,169 @@
+{
+  "date": "2026-12-18",
+  "made_at": "2026-12-18T06:05+00:00",
+  "overview": "Air and missile defence dominated the day, with Germany ordering more mobile Patriot launchers shaped by Ukraine's 'SAMbush' tactics and approving a further €20.7 billion of procurement, including the Taurus NEO cruise missile, Patriot modernisation and missile-warning satellites. Drones remain central: the US is expanding its Drone Dominance programme, US Navy Growlers are now carrying Sidewinders against one-way-attack drones, and lost drones have overtaken sea mines as the main unexploded ordnance hazard in the Black Sea. European collaboration featured through the EU's €1 billion 2027 defence R&D programme, covering railguns, lasers, drone swarms and hypersonic interception. On Ukraine, US peace diplomacy drew criticism from Senator Tillis and from President Zelensky after Trump's G20 remarks, while Ukraine continues to field low-cost, combat-derived kit. In AI, the stories highlight Russia's use of AI for deceptive recruitment of foreign fighters and growing US concern over defence contractors using Chinese AI models.",
+  "topics": [
+    {
+      "name": "Ukraine war",
+      "stories": [
+        {
+          "title": "Germany Orders New Highly Mobile Patriot Launchers Informed By Ukrainian ‘SAMbush’ Tactics",
+          "link": "https://www.twz.com/land/germany-orders-new-highly-mobile-patriot-launchers-informed-by-ukrainian-sambush-tactics",
+          "source": "TWZ",
+          "published": "2026-12-18T01:06:00+00:00",
+          "summary": "Raytheon has won a contract worth nearly $2 billion to supply Germany with upgraded truck-mounted Patriot fire units. The upgrades are explicitly informed by Ukraine's highly mobile use of German-donated Patriots, including 'SAMbush' ambushes that downed Russian aircraft such as an A-50. The order reflects the growing premium on air defence mobility and survivability as static systems become ever more vulnerable.",
+          "also_reported": []
+        },
+        {
+          "title": "Lost Drones, Not Sea Mines, Now Black Sea’s Most Common Unexploded Ordnance Threat",
+          "link": "https://www.twz.com/news-features/downed-drones-not-sea-mines-now-black-seas-most-common-unexploded-ordnance-threat",
+          "source": "TWZ",
+          "published": "2026-12-17T20:54:55+00:00",
+          "summary": "A report by maritime security firm Ambrey finds that downed and drifting aerial and sea drones now make up 73% of unexploded ordnance events in the Black Sea, up from 6% in 2022, while sea mine events have fallen sharply. The hazard has spread towards Romania, Bulgaria and Turkey, including a Ukrainian sea drone that exploded near an oil terminal in Constanța. This shows how the drone war is creating spillover risks for NATO states and commercial shipping.",
+          "also_reported": []
+        },
+        {
+          "title": "Ukraine Unveils $2,500 Smart Gun Sight Allowing Troops To Shoot Around Corners",
+          "link": "https://www.twz.com/land/ukraine-unveils-2500-smart-gun-sight-allowing-troops-to-shoot-around-corners",
+          "source": "TWZ",
+          "published": "2026-12-17T14:00:44+00:00",
+          "summary": "Ukraine's Brave1 defence technology incubator has unveiled SPECTATOR, a $2,500 rifle-mounted smart sight with daylight and thermal cameras feeding a helmet monocular, letting troops aim around corners without exposing themselves. The sight was developed by a combat veteran and has been delivered to some units and used in recruit training. It is a low-cost alternative to far pricier Western systems.",
+          "also_reported": []
+        },
+        {
+          "title": "GOP senator slams Kushner, Witkoff for refusing to say Russia invaded Ukraine",
+          "link": "https://www.defensenews.com/news/pentagon-congress/2026/12/17/gop-senator-slams-kushner-witkoff-for-refusing-to-say-russia-invaded-ukraine/",
+          "source": "Defense News",
+          "published": "2026-12-17T22:49:09+00:00",
+          "summary": "Senator Thom Tillis criticised US envoys Jared Kushner and Steve Witkoff for refusing to say that Russia illegally invaded Ukraine, and called Trump's stance on Putin 'deadly wrong'. He urged the next Congress to rescind sanctions waivers and to boost munitions for Ukraine. Trump said at the G20 that Putin wants a deal but Zelensky does not, which Zelensky dismissed as 'nonsense'.",
+          "also_reported": []
+        },
+        {
+          "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
+          "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "published": "2026-12-17T14:55:05+00:00",
+          "summary": "Zelensky called Trump's G20 remark that Ukraine does not want a peace deal 'nonsense', saying it showed Trump was 'taking Russia's side'.",
+          "also_reported": []
+        }
+      ]
+    },
+    {
+      "name": "Defence start-ups",
+      "stories": []
+    },
+    {
+      "name": "AI in defence",
+      "stories": [
+        {
+          "title": "EU defense R&D fund to cover railgun, lasers and drone swarms in 2027",
+          "link": "https://www.defensenews.com/global/europe/2026/12/17/eu-defense-rd-fund-to-cover-railgun-lasers-and-drone-swarms-in-2027/",
+          "source": "Defense News",
+          "published": "2026-12-17T18:45:00+00:00",
+          "summary": "The European Defence Fund will allocate €1 billion in 2027 across 29 topics, including a railgun demonstrator, a laser weapon of more than 100kW, drone swarm testing, affordable munitions for long-range drones and sensors to counter hypersonic missiles. Separately, the MBDA-led Hydis consortium won €100 million to continue work on a European hypersonic interceptor. The programme signals EU efforts to close capability gaps collectively.",
+          "also_reported": [
+            {
+              "source": "C4ISRNet",
+              "link": "https://www.c4isrnet.com/battlefield-tech/directed-energy/2026/12/17/eu-defense-rd-fund-to-cover-railgun-lasers-and-drone-swarms-in-2027/"
+            }
+          ]
+        },
+        {
+          "title": "Inside a deceptive, global, AI-powered Russian recruiting campaign",
+          "link": "https://www.defenseone.com/threats/2026/12/inside-deceptive-global-ai-powered-russian-recruiting-campaign/417874/",
+          "source": "Defense One - All Content",
+          "published": "2026-12-17T20:32:11+00:00",
+          "summary": "Reports by OpenAI and Anthropic, written with Meta's help, expose a Moscow-based group using more than 60 platforms and AI models to deceptively recruit foreign fighters for Russia's war, through fake testimonials, chatbots and spyware. The campaign yielded only around 70 recruits from more than 70,000 leads. Experts warned that countering such information warfare cannot simply be outsourced to private companies.",
+          "also_reported": []
+        },
+        {
+          "title": "Defense firms can use Chinese AI for now, but new rules may loom ahead",
+          "link": "https://www.defenseone.com/business/2026/12/defense-firms-can-use-chinese-ai-now-new-rules-may-loom-ahead/417870/",
+          "source": "Defense One - All Content",
+          "published": "2026-12-17T19:19:46+00:00",
+          "summary": "House Republican committee leaders are calling for a near-total ban on Chinese AI models in federal agencies and contractors, while the administration is weighing disclosure rules instead. Defence contractors are already barred from using DeepSeek. Research suggests some Chinese models write less secure code for US defence contractors, raising supply-chain security concerns.",
+          "also_reported": []
+        }
+      ]
+    },
+    {
+      "name": "Missile and drone warfare",
+      "stories": [
+        {
+          "title": "Germany Orders New Highly Mobile Patriot Launchers Informed By Ukrainian ‘SAMbush’ Tactics",
+          "link": "https://www.twz.com/land/germany-orders-new-highly-mobile-patriot-launchers-informed-by-ukrainian-sambush-tactics",
+          "source": "TWZ",
+          "published": "2026-12-18T01:06:00+00:00",
+          "summary": "Raytheon has won a contract worth nearly $2 billion to supply Germany with upgraded truck-mounted Patriot fire units. The upgrades are explicitly informed by Ukraine's highly mobile use of German-donated Patriots, including 'SAMbush' ambushes that downed Russian aircraft such as an A-50. The order reflects the growing premium on air defence mobility and survivability as static systems become ever more vulnerable.",
+          "also_reported": []
+        },
+        {
+          "title": "Lost Drones, Not Sea Mines, Now Black Sea’s Most Common Unexploded Ordnance Threat",
+          "link": "https://www.twz.com/news-features/downed-drones-not-sea-mines-now-black-seas-most-common-unexploded-ordnance-threat",
+          "source": "TWZ",
+          "published": "2026-12-17T20:54:55+00:00",
+          "summary": "A report by maritime security firm Ambrey finds that downed and drifting aerial and sea drones now make up 73% of unexploded ordnance events in the Black Sea, up from 6% in 2022, while sea mine events have fallen sharply. The hazard has spread towards Romania, Bulgaria and Turkey, including a Ukrainian sea drone that exploded near an oil terminal in Constanța. This shows how the drone war is creating spillover risks for NATO states and commercial shipping.",
+          "also_reported": []
+        },
+        {
+          "title": "EA-18G Growler Now Armed With AIM-9X Sidewinder Spotted Wearing Drone Kill Mark",
+          "link": "https://www.twz.com/air/ea-18g-growler-now-armed-with-aim-9x-sidewinder-spotted-wearing-drone-kill-mark",
+          "source": "TWZ",
+          "published": "2026-12-17T18:47:22+00:00",
+          "summary": "The US Navy has released an image of an EA-18G Growler armed with an AIM-9X Sidewinder and wearing a drone kill mark, amid an unconfirmed claim of the type's first air-to-air kill with the missile. The loadout had not been certified for US operational use as of 2024. Its appearance reflects the push to let every carrier jet help defend against one-way-attack drones in the Middle East.",
+          "also_reported": []
+        },
+        {
+          "title": "EU defense R&D fund to cover railgun, lasers and drone swarms in 2027",
+          "link": "https://www.defensenews.com/global/europe/2026/12/17/eu-defense-rd-fund-to-cover-railgun-lasers-and-drone-swarms-in-2027/",
+          "source": "Defense News",
+          "published": "2026-12-17T18:45:00+00:00",
+          "summary": "The European Defence Fund will allocate €1 billion in 2027 across 29 topics, including a railgun demonstrator, a laser weapon of more than 100kW, drone swarm testing, affordable munitions for long-range drones and sensors to counter hypersonic missiles. Separately, the MBDA-led Hydis consortium won €100 million to continue work on a European hypersonic interceptor. The programme signals EU efforts to close capability gaps collectively.",
+          "also_reported": [
+            {
+              "source": "C4ISRNet",
+              "link": "https://www.c4isrnet.com/battlefield-tech/directed-energy/2026/12/17/eu-defense-rd-fund-to-cover-railgun-lasers-and-drone-swarms-in-2027/"
+            }
+          ]
+        },
+        {
+          "title": "Hegseth announces expansion of Drone Dominance program to 8 categories",
+          "link": "https://www.defensenews.com/video/2026/12/17/hegseth-announces-expansion-of-drone-dominance-program-to-8-categories/",
+          "source": "Defense News",
+          "published": "2026-12-17T16:00:02+00:00",
+          "summary": "Defense Secretary Pete Hegseth announced that the Pentagon's Drone Dominance programme will expand beyond small attack drones to eight categories, which he called the 'Elite 8'.",
+          "also_reported": [
+            {
+              "source": "C4ISRNet",
+              "link": "https://www.c4isrnet.com/video/2026/12/17/hegseth-announces-expansion-of-drone-dominance-program-to-8-categories/"
+            }
+          ]
+        },
+        {
+          "title": "Germany goes on year-end €20 billion military shopping spree: new Taurus missile and more Leopard tanks",
+          "link": "https://www.defensenews.com/global/europe/2026/12/17/germany-goes-on-year-end-e20-billion-military-shopping-spree-new-taurus-missile-and-more-leopard-tanks/",
+          "source": "Defense News",
+          "published": "2026-12-17T13:00:30+00:00",
+          "summary": "German lawmakers approved €20.7 billion of defence procurement, including the first Taurus NEO cruise missiles, 75 more Leopard 2 A8 tanks, the EuroPULS rocket launcher, missile-warning satellites and €1.9 billion for Patriot modernisation. Two truck purchases were withheld over contractual issues and price rises. The package brings Germany's 2026 approvals to €60.5 billion as it aims to build Europe's strongest military by 2039.",
+          "also_reported": []
+        },
+        {
+          "title": "Lockheed Martin conducts first PrSM Increment 4 missile test from HIMARS",
+          "link": "https://www.army-technology.com/news/lockheed-martin-prsm-increment-4/",
+          "source": "Army Technology",
+          "published": "2026-12-17T13:29:54+00:00",
+          "summary": "Lockheed Martin has conducted the first flight test of its offering for the US Army's Precision Strike Missile Increment 4 programme, launched from HIMARS.",
+          "also_reported": []
+        },
+        {
+          "title": "Kongsberg to supply sonar for Canada’s uncrewed mine-hunting vessel",
+          "link": "https://www.naval-technology.com/news/kongsberg-canada-autonomous-mine-vessel/",
+          "source": "Naval Technology",
+          "published": "2026-12-17T13:30:59+00:00",
+          "summary": "Kongsberg has been selected to supply the sonar payload for an autonomous mine countermeasures system that Dominion Dynamics is developing for the Royal Canadian Navy.",
+          "also_reported": []
+        }
+      ]
+    }
+  ]
+}
