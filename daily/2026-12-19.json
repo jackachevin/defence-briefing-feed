@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-19",
+  "made_at": "2026-12-19T05:59+00:00",
+  "overview": "Missile and air defence procurement dominates the day. Germany is funding Patriot upgrades and Israeli-designed precision rockets as part of a wider spending package aimed at making it Europe's strongest military by 2039. The UK has approved its Precision Strike Missile buy and is assessing a larger uncrewed helicopter for anti-submarine work. In the US, RTX has subcontracted General Motors for Tomahawk parts, while South Korea is placing heavy emphasis on unmanned ground, air and counter-drone systems. In Ukraine, forces have again struck the Kerch Bridge rail span ahead of holiday ceasefires, Kyiv has unveiled a battlefield-developed smart rifle sight, and a US senator has criticised President Trump's stance on Putin in negotiations.",
+  "topics": [
+    {
+      "name": "Ukraine war",
+      "stories": [
+        {
+          "title": "Ukraine Makes Another Run At Dropping Russia’s Kerch Bridge Rail Span",
+          "link": "https://www.twz.com/news-features/ukraine-makes-another-run-at-dropping-russias-kerch-bridge-rail-span",
+          "source": "TWZ",
+          "published": "2026-12-18T17:29:09+00:00",
+          "summary": "Ukraine attacked the Kerch Bridge again, briefly halting rail traffic between Russia and occupied Crimea. Unverified satellite imagery purports to show new damage to the rail arch, though Russia says trains resumed by early afternoon. The strike follows November attacks that collapsed part of the roadway, and it adds pressure on Russian supply routes into Crimea days before planned holiday ceasefires.",
+          "also_reported": [
+            {
+              "source": "BBC News",
+              "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "title": "Ukraine unveils rifle sight that lets soldiers see around corners",
+          "link": "https://www.defensenews.com/industry/techwatch/2026/12/18/ukraine-unveils-rifle-sight-that-lets-soldiers-see-around-corners/",
+          "source": "Defense News",
+          "published": "2026-12-18T17:57:06+00:00",
+          "summary": "Ukraine's Brave1 initiative has unveiled a smart rifle sight that streams stabilised daylight and thermal video to a helmet-mounted monocular, letting soldiers aim and fire around corners while staying behind cover. It was developed by a combat veteran and tested with frontline units. An AI module to help shoot down drones is planned.",
+          "also_reported": []
+        },
+        {
+          "title": "President is ‘dead wrong’ for supporting Putin in Ukraine negotiations: senator",
+          "link": "https://www.defensenews.com/video/2026/12/18/president-is-dead-wrong-for-supporting-putin-in-ukraine-negotiations-senator/",
+          "source": "Defense News",
+          "published": "2026-12-18T17:36:40+00:00",
+          "summary": "Outgoing Republican Senator Thom Tillis has criticised President Trump for offering Vladimir Putin anything but disdain over the invasion of Ukraine during negotiations. It signals political dissent in Washington over the US approach to peace talks.",
+          "also_reported": []
+        }
+      ]
+    },
+    {
+      "name": "Defence start-ups",
+      "stories": []
+    },
+    {
+      "name": "AI in defence",
+      "stories": []
+    },
+    {
+      "name": "Missile and drone warfare",
+      "stories": [
+        {
+          "title": "Germany, RTX’s Raytheon ink $1.9 billion deal for Patriot fire units",
+          "link": "https://www.defensenews.com/industry/techwatch/2026/12/18/germany-rtxs-raytheon-ink-1-9-billion-deal-for-patriot-fire-units/",
+          "source": "Defense News",
+          "published": "2026-12-18T20:13:53+00:00",
+          "summary": "Raytheon has won a $1.9 billion contract to supply Germany with truck-mounted, upgraded Patriot air and missile defence systems, with a design shaped by lessons from drone warfare in Ukraine. Diehl Defence also announced a $4 billion deal with Elbit to produce EXTRA precision rockets in Germany. Both form part of a $22.16 billion package intended to make Germany's armed forces Europe's strongest by 2039.",
+          "also_reported": []
+        },
+        {
+          "title": "RTX awards subcontract to GM for Tomahawk missile components",
+          "link": "https://www.defensenews.com/industry/techwatch/2026/12/18/rtx-awards-subcontract-to-gm-for-tomahawk-missile-components/",
+          "source": "Defense News",
+          "published": "2026-12-18T16:10:00+00:00",
+          "summary": "RTX has awarded General Motors' defence unit an undisclosed subcontract to build Tomahawk missile components. The work supports a seven-year, $22.9 billion Pentagon contract to accelerate Tomahawk production, reflecting efforts to scale up long-range strike manufacturing.",
+          "also_reported": []
+        },
+        {
+          "title": "South Korea bets big on unmanned weaponry in standoff with the North",
+          "link": "https://www.defensenews.com/global/asia-pacific/2026/12/18/south-korea-bets-big-on-unmanned-weaponry-in-standoff-with-the-north/",
+          "source": "Defense News",
+          "published": "2026-12-18T12:57:56+00:00",
+          "summary": "At the inaugural K-DEX exhibition in Seoul, South Korean firms showcased unmanned ground vehicles, drones, loitering munitions and counter-drone concepts as the country relies on unmanned technology to offset North Korea's numerical advantage. Exhibits included Hanwha's M-IFV unmanned combat vehicle and KAI's K-LUCAS attack drone. KAI also plans to test a drone-detecting radar on its Miron helicopter.",
+          "also_reported": [
+            {
+              "source": "C4ISRNet",
+              "link": "https://www.c4isrnet.com/unmanned/2026/12/18/south-korea-bets-big-on-unmanned-weaponry-in-standoff-with-the-north/"
+            }
+          ]
+        },
+        {
+          "title": "Precision Strike Missile buy approved by UK",
+          "link": "https://ukdefencejournal.org.uk/precision-strike-missile-buy-approved-by-uk/",
+          "source": "UK Defence Journal",
+          "published": "2026-12-18T14:00:01+00:00",
+          "summary": "Minister Luke Pollard has confirmed in Parliament that the MoD has approved procurement of the Precision Strike Missile, to be fired from the British Army's upgraded M270A2 launchers with a range of more than 500 km and first deliveries around 2027. Separately, funding for new-build Storm Shadow missiles has been moved into low-cost mass munitions and one-way attack drones.",
+          "also_reported": []
+        },
+        {
+          "title": "UK weighs larger Schiebel drone for submarine hunting",
+          "link": "https://ukdefencejournal.org.uk/uk-weighs-larger-schiebel-drone-for-submarine-hunting/",
+          "source": "UK Defence Journal",
+          "published": "2026-12-18T13:00:07+00:00",
+          "summary": "The Royal Navy is assessing the Schiebel S-300 uncrewed helicopter, which could carry dipping sonar or sonobuoys for anti-submarine warfare, beyond the capability of the S-100 Peregrine it already operates. Ministers say any decision will depend on requirements and affordability, as the Navy moves towards autonomous rotorcraft.",
+          "also_reported": []
+        },
+        {
+          "title": "Germany signs $5bn missile procurement, production agreements with Israel",
+          "link": "https://www.army-technology.com/news/germany-israel-missile-deal/",
+          "source": "Army Technology",
+          "published": "2026-12-18T16:36:45+00:00",
+          "summary": "Germany has signed agreements worth about $5 billion to acquire Israeli precision surface-to-surface missiles and establish production in Germany. The deals expand the Bundeswehr's long-range firepower and ammunition stocks.",
+          "also_reported": []
+        }
+      ]
+    }
+  ]
+}
