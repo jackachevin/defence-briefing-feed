@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-20",
+  "made_at": "2026-12-20T05:58+00:00",
+  "overview": "Today's on-topic coverage centres on the Russia-Ukraine war and its spillover into Nato territory. Romania has accused Russia of attacking three cargo ships in its waters, reflecting growing European concern about Russian action against Ukraine's backers. Separately, Ukraine says it has identified a suspect in the Kyiv car bombing that killed a senior general and intends to charge him in absentia with terrorism offences.",
+  "topics": [
+    {
+      "name": "Ukraine war",
+      "stories": [
+        {
+          "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+          "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "published": "2026-12-19T17:22:40+00:00",
+          "summary": "Romania has accused Russia of attacking three cargo ships in the waters of the Nato member state. The allegation comes amid growing concern across Europe over Russian moves against countries backing Ukraine.",
+          "also_reported": []
+        },
+        {
+          "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+          "link": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "published": "2026-12-19T15:59:59+00:00",
+          "summary": "Ukraine says it has identified a suspect in the Kyiv car bombing that killed a senior general. Officials have not named the man, whom they intend to charge in absentia with terrorism offences.",
+          "also_reported": []
+        }
+      ]
+    },
+    {
+      "name": "Defence start-ups",
+      "stories": []
+    },
+    {
+      "name": "AI in defence",
+      "stories": []
+    },
+    {
+      "name": "Missile and drone warfare",
+      "stories": []
+    }
+  ]
+}
