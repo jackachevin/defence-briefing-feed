@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-21",
+  "made_at": "2026-12-21T06:23+00:00",
+  "overview": "Uncrewed and autonomous systems feature prominently, with the MoD disclosing 33 open contracts for air drones worth almost £1.5 billion against a wider commitment of at least £4 billion on autonomous systems. Sovereign AI is a second theme: the MoD is planning a competition for a UK-controlled large language model and is working with Valarian on secure data infrastructure linked to military innovation with Ukraine. Integrated air and missile defence also appears, through newly released 2006 papers showing Tony Blair was willing to host US interceptors, set against the Chief of the Defence Staff's remarks on past under-investment in this area. In Ukraine, fresh strikes on the Crimean Bridge have halted rail traffic.",
+  "topics": [
+    {
+      "name": "Ukraine war",
+      "stories": [
+        {
+          "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+          "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "published": "2026-12-20T22:19:15+00:00",
+          "summary": "Ukraine says fresh strikes have hit the Crimean Bridge, and rail services across it have been suspended while officials inspect the structure for damage.",
+          "also_reported": []
+        },
+        {
+          "title": "UK invests in sovereign AI infrastructure to accelerate military innovation with Ukraine",
+          "link": "https://www.gov.uk/government/news/uk-invests-in-sovereign-ai-infrastructure-to-accelerate-military-innovation-with-ukraine",
+          "source": "Ministry of Defence - Activity on GOV.UK",
+          "published": "2026-12-20T18:57:55+00:00",
+          "summary": "The MoD is working with British company Valarian to build a secure system for storing and sharing sensitive military data. The government frames this as sovereign AI infrastructure to speed up military innovation with Ukraine.",
+          "also_reported": []
+        }
+      ]
+    },
+    {
+      "name": "Defence start-ups",
+      "stories": []
+    },
+    {
+      "name": "AI in defence",
+      "stories": [
+        {
+          "title": "Defence plans contest to find a sovereign AI model",
+          "link": "https://ukdefencejournal.org.uk/defence-plans-contest-to-find-a-sovereign-ai-model/",
+          "source": "UK Defence Journal",
+          "published": "2026-12-20T11:00:23+00:00",
+          "summary": "The MoD plans a competition, run by the Defence AI Centre and Task Force RAID, to find a sovereign or UK-controlled general-purpose large language model for defence and national security, with the formal tender expected on 1 February 2027 and deployment by May 2027. Models will be tested on practical defence tasks and on their ability to operate when internet and supplier services are denied, reflecting concerns about AI sovereignty and dependency.",
+          "also_reported": []
+        },
+        {
+          "title": "UK invests in sovereign AI infrastructure to accelerate military innovation with Ukraine",
+          "link": "https://www.gov.uk/government/news/uk-invests-in-sovereign-ai-infrastructure-to-accelerate-military-innovation-with-ukraine",
+          "source": "Ministry of Defence - Activity on GOV.UK",
+          "published": "2026-12-20T18:57:55+00:00",
+          "summary": "The MoD is working with British company Valarian to build a secure system for storing and sharing sensitive military data. The government frames this as sovereign AI infrastructure to speed up military innovation with Ukraine.",
+          "also_reported": []
+        }
+      ]
+    },
+    {
+      "name": "Missile and drone warfare",
+      "stories": [
+        {
+          "title": "Defence has thirty-three open contracts for air drones",
+          "link": "https://ukdefencejournal.org.uk/defence-has-thirty-three-open-contracts-for-air-drones/",
+          "source": "UK Defence Journal",
+          "published": "2026-12-20T14:00:59+00:00",
+          "summary": "A parliamentary answer from minister Luke Pollard shows the MoD has 33 open contracts for uncrewed aerial systems, worth about £1.47 billion in total, a figure that excludes maritime, land and counter-drone systems. It matters because drones are taking a growing share of defence spending, in line with the Strategic Defence Review's force-mix targets and a commitment of at least £4 billion on autonomous systems this Parliament.",
+          "also_reported": []
+        },
+        {
+          "title": "Then PM Blair wanted to host US missile defence site",
+          "link": "https://ukdefencejournal.org.uk/then-pm-blair-wanted-to-host-us-missile-defence-site/",
+          "source": "UK Defence Journal",
+          "published": "2026-12-20T13:00:03+00:00",
+          "summary": "Downing Street papers released at the National Archives show that in March 2006 Tony Blair concluded Britain should offer to host US missile defence interceptors, judging that a potential security gain outweighed a certain political row. The US later chose Poland and the Czech Republic, and the story links this to the current Chief of the Defence Staff's admission that the UK chose not to invest in integrated air and missile defence for decades.",
+          "also_reported": []
+        }
+      ]
+    }
+  ]
+}
