@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-22",
+  "made_at": "2026-12-22T06:13+00:00",
+  "overview": "Ukraine's campaign against the Kerch Bridge dominates the day. Fire Point has unveiled FP-1/2 kamikaze drones with shaped-charge or EFP-style warheads built to cut the bridge, and strikes have halted rail traffic across it. Elsewhere in the Ukraine war, Russian attacks are intensifying on Zaporizhzhia, the major city closest to the front line. On AI, a Pentagon review shows wide take-up of the GenAI.mil platform but little evidence yet of productivity gains. Newly released archive papers also show how Tony Blair lobbied Germany in 2002 to save the European Meteor missile programme.",
+  "topics": [
+    {
+      "name": "Ukraine war",
+      "stories": [
+        {
+          "title": "Ukraine Has Kamikaze Drones With Warheads Designed Specifically To Sever The Kerch Bridge",
+          "link": "https://www.twz.com/news-features/ukraine-has-kamikaze-drones-with-warheads-designed-specifically-to-sever-the-kerch-bridge",
+          "source": "TWZ",
+          "published": "2026-12-21T19:56:33+00:00",
+          "summary": "Ukrainian contractor Fire Point has revealed FP-1/2 kamikaze drones with new outward-angled warheads, apparently shaped-charge or explosively formed penetrator designs, intended to cut through the Kerch Bridge's reinforced concrete and steel. It tested them on full-scale mock-ups built from Russian design documents. The reveal follows a surge of strikes since November that dropped a road span and badly damaged the rail span, underlining Ukraine's sustained effort to sever Crimea's link to Russia.",
+          "also_reported": []
+        },
+        {
+          "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+          "link": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "published": "2026-12-21T18:35:49+00:00",
+          "summary": "Zaporizhzhia, the major Ukrainian city closest to the front line, has seen a sharp increase in deadly Russian attacks that are upending residents' lives.",
+          "also_reported": []
+        },
+        {
+          "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
+          "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "published": "2026-12-21T09:41:29+00:00",
+          "summary": "Ukraine says its strikes on the Crimean Bridge have halted rail traffic. Services have been suspended while officials inspect the structure for damage.",
+          "also_reported": []
+        }
+      ]
+    },
+    {
+      "name": "Defence start-ups",
+      "stories": []
+    },
+    {
+      "name": "AI in defence",
+      "stories": [
+        {
+          "title": "Pentagon embraces generative AI but results remain unclear, review says",
+          "link": "https://www.defensenews.com/pentagon/2026/12/21/pentagon-embraces-generative-ai-but-results-remain-unclear/",
+          "source": "Defense News",
+          "published": "2026-12-21T13:00:00+00:00",
+          "summary": "The Pentagon's year-in-review of GenAI.mil reports nearly 376 million prompts from about 2 million users, with uses ranging from back-office tasks to mission planning. However, it offers little evidence of improved productivity or services, and the programme's cost has not been disclosed.",
+          "also_reported": []
+        }
+      ]
+    },
+    {
+      "name": "Missile and drone warfare",
+      "stories": [
+        {
+          "title": "Ukraine Has Kamikaze Drones With Warheads Designed Specifically To Sever The Kerch Bridge",
+          "link": "https://www.twz.com/news-features/ukraine-has-kamikaze-drones-with-warheads-designed-specifically-to-sever-the-kerch-bridge",
+          "source": "TWZ",
+          "published": "2026-12-21T19:56:33+00:00",
+          "summary": "Ukrainian contractor Fire Point has revealed FP-1/2 kamikaze drones with new outward-angled warheads, apparently shaped-charge or explosively formed penetrator designs, intended to cut through the Kerch Bridge's reinforced concrete and steel. It tested them on full-scale mock-ups built from Russian design documents. The reveal follows a surge of strikes since November that dropped a road span and badly damaged the rail span, underlining Ukraine's sustained effort to sever Crimea's link to Russia.",
+          "also_reported": []
+        },
+        {
+          "title": "Tony Blair lobbied Schröder to save Meteor missile",
+          "link": "https://ukdefencejournal.org.uk/tony-blair-lobbied-schroder-to-save-meteor-missile/",
+          "source": "UK Defence Journal",
+          "published": "2026-12-21T14:36:47+00:00",
+          "summary": "Newly released National Archives papers show that Tony Blair wrote to Gerhard Schröder in May 2002 urging him to push the Meteor missile through the Bundestag, because Germany was the only partner yet to sign the memorandum of understanding. The development contract was signed with MBDA in December 2002, and Meteor now arms RAF Typhoons; Britain has backed supplying it for Ukraine's Gripens.",
+          "also_reported": []
+        }
+      ]
+    }
+  ]
+}
