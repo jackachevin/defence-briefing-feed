@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-23",
+  "made_at": "2026-12-23T06:13+00:00",
+  "overview": "Ukraine dominates the day: Kyiv has made its first confirmed fully effective strike with the home-grown FP-7 ballistic missile, and is preparing its defence industry for a 2027 export drive. Both sides stepped up attacks, including on bridges, before the first of three Christmas ceasefires, and Italy has denied a report that it would give Ukraine Tranche 1 Eurofighters. The drone and counter-drone challenge is a second major theme. Switzerland is buying Skyranger and IRIS-T systems, STARK has unveiled a layered counter-drone system with lasers, US Army Europe is lending small drones to units without their own, and Shield AI's X-BAT vertical take-off stealth drone has begun engine testing. Elsewhere, the US has approved a possible $12bn sale of missile warning satellites to Saudi Arabia, and Iran has blamed the US for a deadly drone strike in Iraq.",
+  "topics": [
+    {
+      "name": "Ukraine war",
+      "stories": [
+        {
+          "title": "Tranche 1 Eurofighters Would Be A Potent But Painful Addition To Ukraine’s Air Force",
+          "link": "https://www.twz.com/air/tranche-1-eurofighters-would-be-a-potent-but-painful-addition-to-ukraines-air-force",
+          "source": "TWZ",
+          "published": "2026-12-22T22:34:51+00:00",
+          "summary": "Bloomberg reported that Italy would give Ukraine 12 early Tranche 1 Eurofighter Typhoons in a $2.14bn aid package, a claim Italy's Defence Ministry has categorically denied. TWZ assesses that the jets would be potent fighters. However, they would add yet another type to Ukraine's already diverse fleet and bring heavy maintenance, training and obsolescence burdens.",
+          "also_reported": []
+        },
+        {
+          "title": "Home-Grown Ukrainian FP-7 Ballistic Missile Gets New Vote Of Confidence",
+          "link": "https://www.twz.com/land/home-grown-ukrainian-fp-7-ballistic-missile-gets-new-vote-of-confidence",
+          "source": "TWZ",
+          "published": "2026-12-22T18:21:37+00:00",
+          "summary": "Ukraine has released strike footage of its domestically built Fire Point FP-7 short-range ballistic missile hitting a Russian drone unit's command post in occupied Kherson region. President Zelensky called it the 'first 100% effective strike', which hints at earlier problems with the missile. Home-grown ballistic missiles give Ukraine strike capacity that does not depend on foreign suppliers.",
+          "also_reported": [
+            {
+              "source": "BBC News",
+              "link": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "title": "Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire",
+          "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "published": "2026-12-23T03:54:52+00:00",
+          "summary": "Russian air strikes killed at least seven people in Ukraine in the hours before the first of three 48-hour Christmas ceasefires was due to begin. Both sides also stepped up attacks on bridges.",
+          "also_reported": [
+            {
+              "source": "BBC News",
+              "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "title": "Ukraine readies defence sector for 2027 export drive",
+          "link": "https://www.army-technology.com/news/ukraine-readies-defence-sector-for-2027-export-drive/",
+          "source": "Army Technology",
+          "published": "2026-12-22T17:23:01+00:00",
+          "summary": "Ukraine has set itself a series of targets for 2027 intended to boost its defence sector and open up greater export opportunities.",
+          "also_reported": []
+        }
+      ]
+    },
+    {
+      "name": "Defence start-ups",
+      "stories": []
+    },
+    {
+      "name": "AI in defence",
+      "stories": []
+    },
+    {
+      "name": "Missile and drone warfare",
+      "stories": [
+        {
+          "title": "X-BAT VTOL Stealth Drone’s Engine Test Shows Crucial Design Feature",
+          "link": "https://www.twz.com/news-features/x-bat-vtol-fighter-drone-engine-test-shows-crucial-design-feature",
+          "source": "TWZ",
+          "published": "2026-12-22T22:11:30+00:00",
+          "summary": "Shield AI's X-BAT prototype, a stealth 'fighter' drone, has completed engine test runs while standing vertically on its launch trailer. The test revealed a large auxiliary intake on top of the fuselage that keeps air flowing to the engine during vertical take-off and landing. Crane-suspended and untethered flights are next, with a fully missionised X-BAT targeted for 2028.",
+          "also_reported": []
+        },
+        {
+          "title": "Home-Grown Ukrainian FP-7 Ballistic Missile Gets New Vote Of Confidence",
+          "link": "https://www.twz.com/land/home-grown-ukrainian-fp-7-ballistic-missile-gets-new-vote-of-confidence",
+          "source": "TWZ",
+          "published": "2026-12-22T18:21:37+00:00",
+          "summary": "Ukraine has released strike footage of its domestically built Fire Point FP-7 short-range ballistic missile hitting a Russian drone unit's command post in occupied Kherson region. President Zelensky called it the 'first 100% effective strike', which hints at earlier problems with the missile. Home-grown ballistic missiles give Ukraine strike capacity that does not depend on foreign suppliers.",
+          "also_reported": [
+            {
+              "source": "BBC News",
+              "link": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "title": "Switzerland buys Skyranger air-defense cannons, more IRIS-T SLM units",
+          "link": "https://www.defensenews.com/global/europe/2026/12/22/switzerland-buys-skyranger-air-defense-cannons-more-iris-t-slm-units/",
+          "source": "Defense News",
+          "published": "2026-12-22T15:48:32+00:00",
+          "summary": "Switzerland will buy eight Rheinmetall Skyranger 35mm air defence fire units, worth an estimated 400 to 600 million francs, to protect sites such as power plants and air bases against drones, air-to-surface munitions and cruise missiles. The order follows a contract for two more IRIS-T SLM medium-range units. Both deals are part of a wider European push, prompted by the war in Ukraine, to rebuild neglected air defences.",
+          "also_reported": []
+        },
+        {
+          "title": "US Army in Europe lends drones to units without their own",
+          "link": "https://ukdefencejournal.org.uk/us-army-in-europe-lends-drones-to-units-without-their-own/",
+          "source": "UK Defence Journal",
+          "published": "2026-12-22T15:00:27+00:00",
+          "summary": "US Army Europe and Africa units can now borrow small drones from a lending closet at Balli Airfield in Germany, to cover gaps left by procurement delays. Units use the kit for training, exercises and setting up their own drone programmes. Operators must first show they have completed the required training courses.",
+          "also_reported": []
+        },
+        {
+          "title": "STARK unveils layered counter-drone system with lasers",
+          "link": "https://ukdefencejournal.org.uk/stark-unveils-layered-counter-drone-system-with-lasers/",
+          "source": "UK Defence Journal",
+          "published": "2026-12-22T12:30:56+00:00",
+          "summary": "German firm STARK has unveiled a layered counter-drone system run by its AI-enabled Minerva command software. The system links sensors with interceptor drones, a laser and new counter-drone rockets, and picks the cheapest effector for each threat. No integrated live-fire results have been published, but the cost focus reflects a central problem in defending against cheap mass drones.",
+          "also_reported": []
+        },
+        {
+          "title": "Iran blames US for deadly drone strike in Iraq",
+          "link": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "published": "2026-12-22T12:47:13+00:00",
+          "summary": "Iran has accused the US of a drone strike on a car in southern Iraq on Monday that killed three Iranians and an Iraqi. The US has not yet commented.",
+          "also_reported": []
+        },
+        {
+          "title": "US clears possible $12bn Saudi missile warning and satellite sale",
+          "link": "https://www.army-technology.com/news/us-saudi-arabia-military-sale/",
+          "source": "Army Technology",
+          "published": "2026-12-22T16:17:37+00:00",
+          "summary": "The US State Department has approved a possible $12bn sale to Saudi Arabia of ballistic missile warning satellites, satellite ground stations and secure communications equipment.",
+          "also_reported": []
+        }
+      ]
+    }
+  ]
+}
