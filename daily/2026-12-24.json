@@ -1,0 +1,154 @@
+{
+  "date": "2026-12-24",
+  "made_at": "2026-12-24T06:15+00:00",
+  "overview": "Drone and counter-drone warfare dominate the day: the Pentagon's JIATF-401 published its first counter-small-drone handbook, which stresses layered defences and lessons from Ukraine, while the UK extended restricted airspace and new shoot-down powers to 155 more defence sites. In the Ukraine war, Kyiv used its homegrown FP-7 ballistic missile against a Russian target for the first time, and deadly Russian strikes preceded a two-day Christmas ceasefire. SpaceX acknowledged it throttled Starlink in Ukraine over what it called unauthorised drone use, highlighting how dependent military operations are on commercial space services. Longer-range strike and cost-effective air defence also feature, with France launching the SCALP Mk2 upgrade to Storm Shadow's twin and UK ministers weighing hyper-velocity projectiles for ground-based air defence. Uncrewed systems are spreading into logistics too, as US Marines pursue autonomous low-profile 'narco-sub' vessels for contested Pacific resupply.",
+  "topics": [
+    {
+      "name": "Ukraine war",
+      "stories": [
+        {
+          "title": "Ukraine takes out first Russian target with homegrown ballistic missile",
+          "link": "https://www.defensenews.com/global/europe/2026/12/23/ukraine-takes-out-first-russian-target-with-homegrown-ballistic-missile/",
+          "source": "Defense News",
+          "published": "2026-12-23T22:54:56+00:00",
+          "summary": "Ukraine used its domestically produced FP-7 ballistic missile against a Russian military target for the first time, which manufacturer Fire Point said was a command post and drone unit site in occupied Kherson. The missile has a reported range of about 250km and demonstrates Ukraine's growing defence industrial base, though experts say it will only have substantial impact if produced in high volumes.",
+          "also_reported": []
+        },
+        {
+          "title": "SpaceX says it slowed Starlink in Ukraine, claims unauthorized drone use",
+          "link": "https://www.defensenews.com/industry/techwatch/2026/12/23/spacex-says-it-slowed-starlink-in-ukraine-claims-unauthorized-drone-use/",
+          "source": "Defense News",
+          "published": "2026-12-23T19:12:10+00:00",
+          "summary": "SpaceX acknowledged that in October it imposed speed limits on Starlink in Ukraine, citing unauthorised drone use on connections supplied under a US Air Force contract that excludes aircraft. It said it later lifted the restriction in Ukrainian-controlled territory but kept it in Russian-held areas. Ukrainian officials say the move disrupted military operations, and it has fuelled a political dispute involving Zelenskyy, the White House and Musk.",
+          "also_reported": [
+            {
+              "source": "BBC News",
+              "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "C4ISRNet",
+              "link": "https://www.c4isrnet.com/battlefield-tech/2026/12/23/spacex-says-it-slowed-starlink-in-ukraine-claims-unauthorized-drone-use/"
+            }
+          ]
+        },
+        {
+          "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
+          "link": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "published": "2026-12-24T05:21:40+00:00",
+          "summary": "A two-day Christmas ceasefire between Ukraine and Russia has come into force after heavy bombardment. It is the first nationwide truce since the spring, and Ukrainians hope it will bring some relief.",
+          "also_reported": []
+        },
+        {
+          "title": "Deadly strike on Kyiv damages homes and school ahead of ceasefire",
+          "link": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "published": "2026-12-23T14:08:12+00:00",
+          "summary": "A deadly Russian missile strike on Kyiv damaged residential buildings and a nearby kindergarten ahead of the ceasefire.",
+          "also_reported": []
+        }
+      ]
+    },
+    {
+      "name": "Defence start-ups",
+      "stories": []
+    },
+    {
+      "name": "AI in defence",
+      "stories": [
+        {
+          "title": "Marines Getting Autonomous ‘Narco-Sub’ Capable Of Hauling Nine-Tons",
+          "link": "https://www.twz.com/sea/marines-getting-autonomous-narco-sub-capable-of-hauling-nine-tons",
+          "source": "TWZ",
+          "published": "2026-12-23T19:41:01+00:00",
+          "summary": "Saronic, maker of the Corsair uncrewed surface vessel, is prototyping an autonomous low-profile vessel based on drug-smuggling narco-sub designs, after the Defense Innovation Unit awarded semi-submersible resupply prototyping contracts to it and two other firms. The US Marine Corps wants such hard-to-detect craft to supply distributed littoral units operating within range of Chinese weapons in the Pacific.",
+          "also_reported": []
+        }
+      ]
+    },
+    {
+      "name": "Missile and drone warfare",
+      "stories": [
+        {
+          "title": "Ukraine takes out first Russian target with homegrown ballistic missile",
+          "link": "https://www.defensenews.com/global/europe/2026/12/23/ukraine-takes-out-first-russian-target-with-homegrown-ballistic-missile/",
+          "source": "Defense News",
+          "published": "2026-12-23T22:54:56+00:00",
+          "summary": "Ukraine used its domestically produced FP-7 ballistic missile against a Russian military target for the first time, which manufacturer Fire Point said was a command post and drone unit site in occupied Kherson. The missile has a reported range of about 250km and demonstrates Ukraine's growing defence industrial base, though experts say it will only have substantial impact if produced in high volumes.",
+          "also_reported": []
+        },
+        {
+          "title": "SpaceX says it slowed Starlink in Ukraine, claims unauthorized drone use",
+          "link": "https://www.defensenews.com/industry/techwatch/2026/12/23/spacex-says-it-slowed-starlink-in-ukraine-claims-unauthorized-drone-use/",
+          "source": "Defense News",
+          "published": "2026-12-23T19:12:10+00:00",
+          "summary": "SpaceX acknowledged that in October it imposed speed limits on Starlink in Ukraine, citing unauthorised drone use on connections supplied under a US Air Force contract that excludes aircraft. It said it later lifted the restriction in Ukrainian-controlled territory but kept it in Russian-held areas. Ukrainian officials say the move disrupted military operations, and it has fuelled a political dispute involving Zelenskyy, the White House and Musk.",
+          "also_reported": [
+            {
+              "source": "BBC News",
+              "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "C4ISRNet",
+              "link": "https://www.c4isrnet.com/battlefield-tech/2026/12/23/spacex-says-it-slowed-starlink-in-ukraine-claims-unauthorized-drone-use/"
+            }
+          ]
+        },
+        {
+          "title": "The US military just released a new counter-drone handbook. Here are the highlights.",
+          "link": "https://www.defensenews.com/industry/techwatch/2026/12/23/the-us-military-just-released-a-new-counter-drone-handbook-here-are-the-highlights/",
+          "source": "Defense News",
+          "published": "2026-12-23T17:43:52+00:00",
+          "summary": "The Pentagon's JIATF-401 published a counter-small-drone fundamentals handbook that draws on lessons from the Russia-Ukraine war and other theatres. Its central message is that no single technology defeats drones and a layered defence is needed. It recommends standardised counter-drone gunnery programmes, endorses targeting enemy drone infrastructure before launch, and predicts directed-energy weapons will become a cornerstone of counter-drone defence.",
+          "also_reported": [
+            {
+              "source": "Defense One - All Content",
+              "link": "https://www.defenseone.com/threats/2026/12/new-counter-drone-handbook-lays-out-lessonsand-unsolved-problems/417977/"
+            },
+            {
+              "source": "C4ISRNet",
+              "link": "https://www.c4isrnet.com/battlefield-tech/2026/12/23/the-us-military-just-released-a-new-counter-drone-handbook-here-are-the-highlights/"
+            }
+          ]
+        },
+        {
+          "title": "France launches upgrade of Storm Shadow’s twin SCALP",
+          "link": "https://ukdefencejournal.org.uk/france-launches-upgrade-of-storm-shadows-twin-scalp/",
+          "source": "UK Defence Journal",
+          "published": "2026-12-24T06:00:19+00:00",
+          "summary": "OCCAR and France's armaments directorate have notified MBDA to begin development and production of SCALP Mk2, the French counterpart of Britain's Storm Shadow. The upgrade adds longer range, a new terminal sensor, jam-resistant navigation and a new warhead. Britain declined to comment on Storm Shadow stockpile orders, and its long-term successor remains the Anglo-French-Italian Stratus programme.",
+          "also_reported": []
+        },
+        {
+          "title": "Anti-drone zones cover over a hundred more defence sites",
+          "link": "https://ukdefencejournal.org.uk/anti-drone-zones-cover-over-a-hundred-more-defence-sites/",
+          "source": "UK Defence Journal",
+          "published": "2026-12-24T00:01:32+00:00",
+          "summary": "Restricted airspace took effect over 155 more MoD and defence industry sites on 24 December under new Armed Forces Act powers. Personnel guarding these sites can now take immediate action against drones, including destroying them, without first calling the police. The MoD says all its most sensitive sites, including major RAF, naval and Army bases, are now covered, with further expansion planned in 2027.",
+          "also_reported": [
+            {
+              "source": "BBC News",
+              "link": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "title": "Hyper-velocity shells weighed for British air defence",
+          "link": "https://ukdefencejournal.org.uk/hyper-velocity-shells-weighed-for-british-air-defence/",
+          "source": "UK Defence Journal",
+          "published": "2026-12-23T14:00:13+00:00",
+          "summary": "In a parliamentary answer, minister Luke Pollard said hyper-velocity projectiles offer potential advantages for intercepting missiles and drones. He added that their suitability for UK ground-based air defence depends on maturity, integration with existing systems and cost per engagement. The question reflects wider efforts to find cheaper alternatives to costly interceptor missiles.",
+          "also_reported": []
+        },
+        {
+          "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
+          "link": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "published": "2026-12-23T16:54:36+00:00",
+          "summary": "Finland says it shot down an unmanned object after it crossed its eastern border with Russia. Officials said it was likely an unmanned aircraft or missile but would not say whether it had been fired from Russia.",
+          "also_reported": []
+        }
+      ]
+    }
+  ]
+}
