@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-25",
+  "made_at": "2026-12-25T06:17+00:00",
+  "overview": "Drones and counter-drone defence dominate today's briefing. Canada has made its largest military drone purchase yet, buying 840 FPV drones for Army testing, and the UK has introduced restricted airspace over 155 more defence sites to guard against hostile drones. In the US, the destroyer USS Pinckney is the first of its class to receive the SPY-6(V)4 radar, part of a wider upgrade to improve air and ballistic missile defence. On Ukraine, a 48-hour Christmas ceasefire appears largely to be holding, though troops and civilians near Sumy remain wary. The MoD has also confirmed that civil servants may build AI agents, mostly through Copilot, after completing training.",
+  "topics": [
+    {
+      "name": "Ukraine war",
+      "stories": [
+        {
+          "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+          "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "published": "2026-12-25T05:56:40+00:00",
+          "summary": "The Pope prayed for the 'peace of Christmas' as a 48-hour Christmas ceasefire between Russia and Ukraine appeared largely to be holding.",
+          "also_reported": []
+        },
+        {
+          "title": "'We're on constant combat alert': Unease near front line as ceasefire begins",
+          "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "published": "2026-12-24T20:56:02+00:00",
+          "summary": "Ukrainian troops near Sumy told the BBC they remain on constant combat alert as the ceasefire begins. They said they would not hesitate to act if Russian forces appeared to be preparing an attack, showing how fragile the truce is.",
+          "also_reported": []
+        },
+        {
+          "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
+          "link": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "published": "2026-12-24T19:53:56+00:00",
+          "summary": "A family in Sumy told the BBC's Paul Adams that the Christmas truce brings little reprieve for the war-weary city. The silence of the ceasefire leaves residents uneasy rather than relieved.",
+          "also_reported": []
+        }
+      ]
+    },
+    {
+      "name": "Defence start-ups",
+      "stories": []
+    },
+    {
+      "name": "AI in defence",
+      "stories": [
+        {
+          "title": "Defence civil servants cleared to build AI agents",
+          "link": "https://ukdefencejournal.org.uk/defence-civil-servants-cleared-to-build-ai-agents/",
+          "source": "UK Defence Journal",
+          "published": "2026-12-24T17:00:25+00:00",
+          "summary": "In a parliamentary answer, minister Luke Pollard confirmed that MoD civil servants may use and create AI agents, mostly delivered through Microsoft Copilot and still in trial or beta stages. Users must complete training before creating agents. Pollard said use is subject to governance, assurance and risk mitigation, in line with the 2025 Strategic Defence Review's call for faster AI adoption.",
+          "also_reported": []
+        }
+      ]
+    },
+    {
+      "name": "Missile and drone warfare",
+      "stories": [
+        {
+          "title": "USS Pinckney Getting SPY-6 Radar To Go With Its Super Electronic Warfare System",
+          "link": "https://www.twz.com/sea/uss-pickney-getting-spy-6-radar-to-go-with-its-super-electronic-warfare-system",
+          "source": "TWZ",
+          "published": "2026-12-24T17:10:56+00:00",
+          "summary": "Work has begun to replace the ageing SPY-1D radar on the US Navy destroyer USS Pinckney with the new AN/SPY-6(V)4, a first for the Arleigh Burke class. The ship already carries the advanced SEWIP Block III electronic warfare suite. The upgrade is part of the Destroyer Modernization 2.0 programme, which could cover up to 20 Flight IIA destroyers and will add better ballistic missile defence tracking and discrimination.",
+          "also_reported": []
+        },
+        {
+          "title": "Canada buys hundreds of FPV drones for Army testing",
+          "link": "https://ukdefencejournal.org.uk/canada-buys-hundreds-of-fpv-drones-for-army-testing/",
+          "source": "UK Defence Journal",
+          "published": "2026-12-24T22:00:44+00:00",
+          "summary": "Canada has awarded C$7.6 million in contracts for 840 Canadian-made FPV drones and AVSS's 'Flying Beehive' system, in which a larger platform deploys several smaller drones. It is the largest drone purchase for testing by the Canadian Armed Forces to date. The purchase supports the Army's MINERVA experimentation programme and reflects NATO armies' efforts to learn from the heavy use of FPV drones in Ukraine.",
+          "also_reported": []
+        },
+        {
+          "title": "Over 150 defence sites become 'anti-drone zones' as part of enhanced base security measures",
+          "link": "https://www.gov.uk/government/news/over-150-defence-sites-become-anti-drone-zones-as-part-of-enhanced-base-security-measures",
+          "source": "Ministry of Defence - Activity on GOV.UK",
+          "published": "2026-12-24T12:04:49+00:00",
+          "summary": "Restricted airspace has been introduced over 155 more defence sites across the UK, turning them into 'anti-drone zones'. The measure is part of enhanced base security intended to better protect sites from hostile drones.",
+          "also_reported": []
+        }
+      ]
+    }
+  ]
+}
