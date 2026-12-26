@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-26",
+  "made_at": "2026-12-26T06:05+00:00",
+  "overview": "Russian missile activity spilling beyond Ukraine dominated the day, with Finnish F/A-18 Hornets shooting down a likely Russian Kh-101 cruise missile. Finland described the incident as very serious but not a direct military threat, while a Labour MP said it showed Putin's growing appetite for risk against NATO. Inside Ukraine, Russian strikes after the Christmas truce injured at least 11 people and cut water to eastern Kyiv. In UK capability news, HII called the Royal Navy's £142 million order for REMUS 620 uncrewed underwater vehicles, for mine-hunting, its largest international order. This reflects the growing role of autonomous maritime systems.",
+  "topics": [
+    {
+      "name": "Ukraine war",
+      "stories": [
+        {
+          "title": "Finland shootdown shows Putin’s risk appetite, Downie warns",
+          "link": "https://ukdefencejournal.org.uk/finland-shootdown-shows-putins-risk-appetite-downie-warns/",
+          "source": "UK Defence Journal",
+          "published": "2026-12-25T13:19:21+00:00",
+          "summary": "Labour MP Graeme Downie said Finland's downing of a likely Russian Kh-101 cruise missile shows Putin's growing willingness to take risks against NATO, even though President Stubb said there was no reason to think it was deliberately aimed at Finland. Downie praised the Finnish pilots but warned NATO and the UK cannot rely on success every time. He also called for the government to measure and publish the economic cost of Russian hostility, which his report estimates at £2 billion to £2.5 billion a year.",
+          "also_reported": [
+            {
+              "source": "UK Defence Journal",
+              "link": "https://ukdefencejournal.org.uk/finnish-jets-shot-down-likely-russian-cruise-missile/"
+            }
+          ]
+        },
+        {
+          "title": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
+          "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "published": "2026-12-26T04:59:12+00:00",
+          "summary": "Russian strikes on Kyiv after the end of a Christmas truce injured at least 11 people, according to the mayor. They also cut water supply to the entire eastern part of the Ukrainian capital.",
+          "also_reported": []
+        }
+      ]
+    },
+    {
+      "name": "Defence start-ups",
+      "stories": []
+    },
+    {
+      "name": "AI in defence",
+      "stories": []
+    },
+    {
+      "name": "Missile and drone warfare",
+      "stories": [
+        {
+          "title": "Royal Navy order tops record year for HII underwater drones",
+          "link": "https://ukdefencejournal.org.uk/royal-navy-order-tops-record-year-for-hii-underwater-drones/",
+          "source": "UK Defence Journal",
+          "published": "2026-12-26T06:00:07+00:00",
+          "summary": "HII says a £142 million ($186 million) Royal Navy order for REMUS 620 uncrewed underwater vehicles and Sea Launcher systems is the largest international order in its unmanned systems history. The vehicles will locate and clear sea mines from mothership vessels under the Mine-Hunting Capability programme, and HII has also doubled its Portchester facility in Hampshire. The deal underlines the Royal Navy's shift towards uncrewed systems working alongside crewed platforms, including future launch from submarine torpedo tubes.",
+          "also_reported": []
+        },
+        {
+          "title": "Finnish jets shot down likely Russian cruise missile",
+          "link": "https://ukdefencejournal.org.uk/finnish-jets-shot-down-likely-russian-cruise-missile/",
+          "source": "UK Defence Journal",
+          "published": "2026-12-25T12:33:28+00:00",
+          "summary": "Finnish President Alexander Stubb said the object shot down by Finnish F/A-18 Hornets over central Finland on 23 December was highly likely an explosive-carrying Russian Kh-101 cruise missile. He said there was no evidence it was deliberately aimed at Finland. The engagement is believed to be Finland's first on a hostile target within its borders since the Second World War. Prime Minister Orpo linked it directly to Russia's war in Ukraine, while the Kremlin declined to comment pending an investigation.",
+          "also_reported": []
+        }
+      ]
+    }
+  ]
+}
