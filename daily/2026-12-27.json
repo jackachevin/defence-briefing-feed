@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-27",
+  "made_at": "2026-12-27T06:05+00:00",
+  "overview": "Missile and drone technology dominates the on-topic stories. An MBDA-led European consortium has won a €100 million EU grant to develop a hypersonic interceptor, and a Swiss start-up has shown passive acoustic tracking of drones. A BAE-owned British firm has also showcased its Koios drone in Chile. In Ukraine, the military is digitising its targeting through the DELTA system and has sharply increased drone orders, including fivefold growth in interceptor drones. Kyiv claims Russian casualties have passed 1.7 million, while Zelensky warns of possible massive Russian strikes. On NATO's northern flank, Finland is investigating another suspected Russian airspace violation days after shooting down a suspected missile.",
+  "topics": [
+    {
+      "name": "Ukraine war",
+      "stories": [
+        {
+          "title": "Ukraine moves all planned strikes onto DELTA targeting hub",
+          "link": "https://ukdefencejournal.org.uk/ukraine-moves-all-planned-strikes-onto-delta-targeting-hub/",
+          "source": "UK Defence Journal",
+          "published": "2026-12-27T05:00:02+00:00",
+          "summary": "Ukraine's Commander-in-Chief has ordered that all planned targets and strike results be recorded only through the Target Hub module of the DELTA combat system from 15 January. The module was tested in combat by the 8th Air Assault Corps and the 20th Army Corps. It is meant to replace manual paperwork with a single system covering target data, strike planning and reporting, shortening the time information takes to reach commanders.",
+          "also_reported": []
+        },
+        {
+          "title": "Ukraine more than doubles drone orders in a year",
+          "link": "https://ukdefencejournal.org.uk/ukraine-more-than-doubles-drone-orders-in-a-year/",
+          "source": "UK Defence Journal",
+          "published": "2026-12-26T18:00:55+00:00",
+          "summary": "Ukraine's Defence Procurement Agency contracted on average 2.3 times as many drones in 2026 as in the previous year. Interceptor drone orders rose fivefold, fibre-optic FPV orders rose 3.3 times, and orders for unmanned ground vehicles and electronic warfare systems both tripled. Defence Minister Evgeniy Khmara said unmanned systems are increasingly shaping the battlefield and credited them with record Russian losses and deep strikes on Russian industry.",
+          "also_reported": []
+        },
+        {
+          "title": "Ukraine says Russian casualties pass one point seven million",
+          "link": "https://ukdefencejournal.org.uk/ukraine-says-russian-casualties-pass-one-point-seven-million/",
+          "source": "UK Defence Journal",
+          "published": "2026-12-26T17:00:52+00:00",
+          "summary": "Ukraine's General Staff estimates that Russia has suffered about 1,703,459 personnel losses (killed and wounded) since February 2022, along with extensive equipment losses. The figures cannot be independently verified. Western and independent estimates are lower but still very large, with the head of MI6 citing more than 1.6 million Russian casualties. The figures matter because they indicate the scale of attrition Russia is sustaining.",
+          "also_reported": []
+        },
+        {
+          "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+          "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "published": "2026-12-26T13:05:14+00:00",
+          "summary": "Zelensky has warned of potential massive Russian strikes ahead of the next ceasefire. The warning follows a strike in Kyiv that killed one person and injured 13, with attacks also reported in Zaporizhzhia and Odesa.",
+          "also_reported": []
+        }
+      ]
+    },
+    {
+      "name": "Defence start-ups",
+      "stories": []
+    },
+    {
+      "name": "AI in defence",
+      "stories": []
+    },
+    {
+      "name": "Missile and drone warfare",
+      "stories": [
+        {
+          "title": "European hypersonic interceptor wins hundred million grant",
+          "link": "https://ukdefencejournal.org.uk/european-hypersonic-interceptor-wins-hundred-million-grant/",
+          "source": "UK Defence Journal",
+          "published": "2026-12-27T06:00:36+00:00",
+          "summary": "An MBDA-led consortium of 50 participants across 17 countries has won a €100 million European Defence Fund grant to design and demonstrate AQUILA, a European endo-atmospheric interceptor. It is intended to counter ballistic missiles with ranges of up to 3,500 km, as well as hypersonic glide vehicles and cruise missiles. The programme aims to fly a demonstrator by 2030 and enter service around 2035, addressing a gap: Europe currently has no fielded defence against hypersonic weapons.",
+          "also_reported": []
+        },
+        {
+          "title": "British Koios drone flown for Chilean audience",
+          "link": "https://ukdefencejournal.org.uk/british-koios-drone-flown-for-chilean-audience/",
+          "source": "UK Defence Journal",
+          "published": "2026-12-26T21:00:23+00:00",
+          "summary": "BAE Systems-owned Callen-Lenz demonstrated its Koios long-endurance VTOL surveillance drone near Santiago, with imagery fed into BAE's GXP geospatial software. The demonstration was aimed at Chilean civil sectors such as energy, mining, environmental monitoring and security. No order has been announced, but the event gives a British-built drone an export showcase in Latin America.",
+          "also_reported": []
+        },
+        {
+          "title": "Swiss sensors track drone in three dimensions by sound",
+          "link": "https://ukdefencejournal.org.uk/swiss-sensors-track-drone-in-three-dimensions-by-sound/",
+          "source": "UK Defence Journal",
+          "published": "2026-12-26T19:00:00+00:00",
+          "summary": "Swiss start-up Askalon Industries says four of its passive JUNO acoustic sensors tracked an FPV drone in three dimensions to within about five metres. The sensors detect drones by sound alone, which matters because a growing share of drones, such as fibre-optic FPVs, emit no detectable radio signal. The sensors feed command systems via the TAK and SAPIENT standards; SAPIENT is a British-developed standard adopted by NATO for counter-drone systems.",
+          "also_reported": []
+        },
+        {
+          "title": "Ukraine more than doubles drone orders in a year",
+          "link": "https://ukdefencejournal.org.uk/ukraine-more-than-doubles-drone-orders-in-a-year/",
+          "source": "UK Defence Journal",
+          "published": "2026-12-26T18:00:55+00:00",
+          "summary": "Ukraine's Defence Procurement Agency contracted on average 2.3 times as many drones in 2026 as in the previous year. Interceptor drone orders rose fivefold, fibre-optic FPV orders rose 3.3 times, and orders for unmanned ground vehicles and electronic warfare systems both tripled. Defence Minister Evgeniy Khmara said unmanned systems are increasingly shaping the battlefield and credited them with record Russian losses and deep strikes on Russian industry.",
+          "also_reported": []
+        },
+        {
+          "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+          "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "published": "2026-12-26T16:48:08+00:00",
+          "summary": "Finland has accused Russia of a new suspected airspace violation, days after shooting down a suspected missile. Finland's defence minister said the incident is being taken seriously and an investigation has been launched.",
+          "also_reported": []
+        }
+      ]
+    }
+  ]
+}
