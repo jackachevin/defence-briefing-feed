@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-28",
+  "made_at": "2026-12-28T06:24+00:00",
+  "overview": "Uncrewed and autonomous systems dominate the day's coverage, with British-linked firms TEKEVER and Kraken showcasing ship-launched surveillance drones at NATO's REPMUS exercise and expanding drone boat production into the United States. Autonomy software is also being pushed into higher-risk missions, with Shield's Hivemind flying radar-hunting Green Wolf drones in a suppression of enemy air defences trial. Missile warfare features heavily: Finland has confirmed that the cruise missile it shot down on 23 December was a Russian Kh-101, while Ukraine says it has struck Russia using only home-made ballistic and cruise missiles. In the Middle East, debris from an intercepted Houthi missile killed two women in Riyadh, underlining the risks posed even by successful interceptions.",
+  "topics": [
+    {
+      "name": "Ukraine war",
+      "stories": [
+        {
+          "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+          "link": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "published": "2026-12-27T23:05:52+00:00",
+          "summary": "President Zelensky has hailed a strike on Russia carried out using only Ukrainian-made ballistic and cruise missiles. He says Ukraine has met its goal of putting home-made ballistic missiles into operational use before the end of the year, a sign of its growing domestic long-range strike capability.",
+          "also_reported": []
+        }
+      ]
+    },
+    {
+      "name": "Defence start-ups",
+      "stories": []
+    },
+    {
+      "name": "AI in defence",
+      "stories": [
+        {
+          "title": "AI pilot flies Green Wolf radar hunting drones",
+          "link": "https://ukdefencejournal.org.uk/ai-pilot-flies-green-wolf-radar-hunting-drones/",
+          "source": "UK Defence Journal",
+          "published": "2026-12-27T14:00:10+00:00",
+          "summary": "Shield's Hivemind autonomy software flew L3Harris Green Wolf launched effects during an exercise, hunting a simulated enemy air defence radar and replanning its search route in under a second when operators moved the search area. A separate hardware-in-the-loop test modelled four drones coordinating in a jammed environment, although this multi-aircraft work was not flown. The trial reflects efforts to hand the dangerous task of suppressing enemy air defences to cheap, autonomous drones that can operate without a continuous link to a ground operator.",
+          "also_reported": []
+        }
+      ]
+    },
+    {
+      "name": "Missile and drone warfare",
+      "stories": [
+        {
+          "title": "Ship-launched drone tracks Marines landing at REPMUS",
+          "link": "https://ukdefencejournal.org.uk/ship-launched-drone-tracks-marines-landing-at-repmus/",
+          "source": "UK Defence Journal",
+          "published": "2026-12-27T21:00:01+00:00",
+          "summary": "A TEKEVER AR3 EVO drone fitted with Arkeus's Warden hyperspectral sensor flew from a Portuguese Navy ship during the REPMUS exercise and detected, identified and tracked targets, including Marines landing ashore. The system uses onboard artificial intelligence to process imagery on the aircraft and fed its data into a shared operational network. The trial shows how small, ship-launched uncrewed aircraft could give naval forces wide-area situational awareness alongside NATO allies.",
+          "also_reported": []
+        },
+        {
+          "title": "British drone boat maker Kraken opens Florida factory",
+          "link": "https://ukdefencejournal.org.uk/british-drone-boat-maker-kraken-opens-florida-factory/",
+          "source": "UK Defence Journal",
+          "published": "2026-12-27T19:00:26+00:00",
+          "summary": "British uncrewed boat maker Kraken Technology Group has opened its first US factory in Flagler Beach, Florida, and plans to invest up to $50 million to reach full production in 2027. The company cites US Department of War demand for domestically built maritime capability, and it aims eventually to build more than 1,000 vessels a year. The move highlights growing demand for uncrewed surface vessels and transatlantic expansion by a British defence firm.",
+          "also_reported": []
+        },
+        {
+          "title": "Finland confirms downed cruise missile was Russian",
+          "link": "https://ukdefencejournal.org.uk/finland-confirms-downed-cruise-missile-was-russian/",
+          "source": "UK Defence Journal",
+          "published": "2026-12-27T17:01:57+00:00",
+          "summary": "Finnish authorities have confirmed that the missile shot down by a Finnish Air Force F/A-18 Hornet over Pyhäjärvi on 23 December was a Russian Kh-101 cruise missile, and its components are now undergoing technical examination. Investigators are seeking to establish what explosives it carried and its intended destination, while the Border Guard is treating the incident as a suspected territorial violation. It is the first reported missile shootdown in the Nordic and Baltic region since Russia's full-scale invasion of Ukraine, and NATO has expressed solidarity with Finland.",
+          "also_reported": []
+        },
+        {
+          "title": "AI pilot flies Green Wolf radar hunting drones",
+          "link": "https://ukdefencejournal.org.uk/ai-pilot-flies-green-wolf-radar-hunting-drones/",
+          "source": "UK Defence Journal",
+          "published": "2026-12-27T14:00:10+00:00",
+          "summary": "Shield's Hivemind autonomy software flew L3Harris Green Wolf launched effects during an exercise, hunting a simulated enemy air defence radar and replanning its search route in under a second when operators moved the search area. A separate hardware-in-the-loop test modelled four drones coordinating in a jammed environment, although this multi-aircraft work was not flown. The trial reflects efforts to hand the dangerous task of suppressing enemy air defences to cheap, autonomous drones that can operate without a continuous link to a ground operator.",
+          "also_reported": []
+        },
+        {
+          "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+          "link": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "published": "2026-12-27T23:05:52+00:00",
+          "summary": "President Zelensky has hailed a strike on Russia carried out using only Ukrainian-made ballistic and cruise missiles. He says Ukraine has met its goal of putting home-made ballistic missiles into operational use before the end of the year, a sign of its growing domestic long-range strike capability.",
+          "also_reported": []
+        },
+        {
+          "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+          "link": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "published": "2026-12-27T12:01:12+00:00",
+          "summary": "Two women have been killed in Riyadh by debris from an intercepted Houthi missile, according to officials. These are the first deaths in the Saudi capital resulting from fighting with the Iran-backed rebel group since October.",
+          "also_reported": []
+        }
+      ]
+    }
+  ]
+}
