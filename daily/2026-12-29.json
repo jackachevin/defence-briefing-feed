@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-29",
+  "made_at": "2026-12-29T06:47+00:00",
+  "overview": "The dominant theme is the US air strikes on Cuba, which President Trump justified by citing a growing Cuban drone, missile and underwater weapons programme. Analysts and Democratic intelligence leaders have questioned whether the threat was real, noting that the drones shown appear crude, short-range and partly built from hobbyist airframes and old Soviet rocket warheads. Spillover from the Ukraine war also featured: Putin admitted that a Russian Kh-101 cruise missile shot down over Finland had strayed because of a technical fault, though Helsinki is continuing its own investigation. Counter-drone capability remains a priority, with the Pentagon offering prize money for affordable interceptors against fast jet-powered drones such as those Russia fires at Ukraine. Europe's defence start-up scene is being fed by grassroots hackathons that link students, engineers, investors and Ukrainian military users.",
+  "topics": [
+    {
+      "name": "Ukraine war",
+      "stories": [
+        {
+          "title": "Putin admits Russian missile strayed into Finland",
+          "link": "https://ukdefencejournal.org.uk/putin-admits-russian-missile-strayed-into-finland/",
+          "source": "UK Defence Journal",
+          "published": "2026-12-28T20:25:47+00:00",
+          "summary": "Putin told Finnish President Stubb that the cruise missile shot down by Finnish F/A-18 Hornets on 23 December was Russian and had strayed because of a technical fault, and he apologised. The Kh-101 had been heading towards a weapons depot during a Russian strike on Ukraine. Finland says it will continue its own investigation and is not accepting the malfunction explanation as the final word.",
+          "also_reported": [
+            {
+              "source": "BBC News",
+              "link": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Defence start-ups",
+      "stories": [
+        {
+          "title": "Inside the Pringles-fueled weekend sprints feeding Europe’s defense tech",
+          "link": "https://www.defensenews.com/global/europe/2026/12/28/inside-the-pringles-fueled-weekend-sprints-feeding-europes-defense-tech/",
+          "source": "Defense News",
+          "published": "2026-12-28T13:14:30+00:00",
+          "summary": "The European Defense Tech Hub has run close to 60 weekend hackathons since June 2024, including one in Paris where around 185 builders and mentors worked on challenges set by firms such as Lysk and Fire Point. The events have spawned more than 140 alumni companies, seven of which were selected for NATO's DIANA 2027 cohort. They are helping to ease hiring, R&D and battlefield-feedback bottlenecks in Europe's defence industry.",
+          "also_reported": [
+            {
+              "source": "C4ISRNet",
+              "link": "https://www.c4isrnet.com/industry/techwatch/2026/12/28/inside-the-pringles-fueled-weekend-sprints-feeding-europes-defense-tech/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AI in defence",
+      "stories": []
+    },
+    {
+      "name": "Missile and drone warfare",
+      "stories": [
+        {
+          "title": "Were Cuba’s Drones Really A Threat?",
+          "link": "https://www.twz.com/news-features/were-cubas-drones-really-a-threat",
+          "source": "TWZ",
+          "published": "2026-12-28T21:59:29+00:00",
+          "summary": "TWZ examined the images of Cuban uncrewed systems released by US officials after Trump ordered strikes on Cuba over its drone and missile programme. One drone was identified as a commercial Chinese Skywalker X8 hobby airframe. A second, weaponised design appears to use warheads repurposed from Soviet-era S-5 rockets, which raises doubts about how serious the threat really was.",
+          "also_reported": [
+            {
+              "source": "BBC News",
+              "link": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "BBC News",
+              "link": "https://www.bbc.co.uk/news/articles/c62334k5g27yo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "BBC News",
+              "link": "https://www.bbc.co.uk/news/videos/cm3vvp4225w6o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "BBC News",
+              "link": "https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "Defense One - All Content",
+              "link": "https://www.defenseone.com/threats/2026/12/can-trump-bomb-away-cubas-drone-ambitions/418009/"
+            },
+            {
+              "source": "Defense One - All Content",
+              "link": "https://www.defenseone.com/threats/2026/12/us-intelligence-flagged-cubas-drone-program-havana-strike-dni-says/418000/"
+            }
+          ]
+        },
+        {
+          "title": "Pentagon offers $300K prize for interceptors to destroy jet-powered drones",
+          "link": "https://www.defensenews.com/industry/techwatch/2026/12/28/pentagon-offers-300k-prize-for-interceptors-to-destroy-jet-powered-drones/",
+          "source": "Defense News",
+          "published": "2026-12-28T21:02:20+00:00",
+          "summary": "The US Defense Innovation Unit is offering up to $300,000 in prizes for affordable, highly automated interceptors that can destroy jet-powered Group 3 drones flying at 500 to 600 km/h. The winners would get prototype contracts for up to 2,500 rounds. The effort reflects the growing threat from such drones, of which Russia launched 4,000 against Ukraine in October.",
+          "also_reported": [
+            {
+              "source": "C4ISRNet",
+              "link": "https://www.c4isrnet.com/industry/techwatch/2026/12/28/pentagon-offers-300k-prize-for-interceptors-to-destroy-jet-powered-drones/"
+            }
+          ]
+        },
+        {
+          "title": "Putin admits Russian missile strayed into Finland",
+          "link": "https://ukdefencejournal.org.uk/putin-admits-russian-missile-strayed-into-finland/",
+          "source": "UK Defence Journal",
+          "published": "2026-12-28T20:25:47+00:00",
+          "summary": "Putin told Finnish President Stubb that the cruise missile shot down by Finnish F/A-18 Hornets on 23 December was Russian and had strayed because of a technical fault, and he apologised. The Kh-101 had been heading towards a weapons depot during a Russian strike on Ukraine. Finland says it will continue its own investigation and is not accepting the malfunction explanation as the final word.",
+          "also_reported": [
+            {
+              "source": "BBC News",
+              "link": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
