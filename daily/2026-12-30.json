@@ -1,0 +1,160 @@
+{
+  "date": "2026-12-30",
+  "made_at": "2026-12-30T06:16+00:00",
+  "overview": "Naval air and missile defence dominates the day, with live firings by Turkish, Italian, French and British warships and a US destroyer's combat tally of drones and cruise missiles shot down. Several firings highlight the Aster family shared with the Royal Navy's Type 45s, and the cost of using expensive interceptors against cheap drones. Uncrewed aircraft continue to advance: Anduril's Fury drone has been seen carrying a possible air-to-surface weapon, the MQ-25A Stingray tanker has moved to its test centre, and the Pentagon is seeking drone swarms to inspect suspected weapons of mass destruction from a distance. On the strategic level, the US strike on Havana over Cuba's alleged drone build-up has divided experts, while Putin has accepted responsibility for a Russian cruise missile entering Finnish airspace. Japan is pressing ahead with stand-off strike missiles and a record drone-focused defence budget.",
+  "topics": [
+    {
+      "name": "Ukraine war",
+      "stories": []
+    },
+    {
+      "name": "Defence start-ups",
+      "stories": [
+        {
+          "title": "Anduril’s Fury Fighter Drone Spotted Flying With Unidentified Weapon Under Its Wing",
+          "link": "https://www.twz.com/air/andurils-fury-fighter-drone-spotted-flying-with-unidentified-weapon-under-its-wing",
+          "source": "TWZ",
+          "published": "2026-12-29T22:10:29+00:00",
+          "summary": "An Anduril YFQ-44A Fury Collaborative Combat Aircraft was photographed off Florida on 12 December carrying an unidentified store, not an AIM-120, under its wing, apparently for the first time in flight. The weapon may be a GBU-39/B Small Diameter Bomb or Anduril's Barracuda 500M cruise missile. It points to Fury expanding beyond air-to-air combat into air-to-surface strike as the US Air Force's CCA programme moves towards operational service around the end of the decade.",
+          "also_reported": []
+        }
+      ]
+    },
+    {
+      "name": "AI in defence",
+      "stories": []
+    },
+    {
+      "name": "Missile and drone warfare",
+      "stories": [
+        {
+          "title": "Anduril’s Fury Fighter Drone Spotted Flying With Unidentified Weapon Under Its Wing",
+          "link": "https://www.twz.com/air/andurils-fury-fighter-drone-spotted-flying-with-unidentified-weapon-under-its-wing",
+          "source": "TWZ",
+          "published": "2026-12-29T22:10:29+00:00",
+          "summary": "An Anduril YFQ-44A Fury Collaborative Combat Aircraft was photographed off Florida on 12 December carrying an unidentified store, not an AIM-120, under its wing, apparently for the first time in flight. The weapon may be a GBU-39/B Small Diameter Bomb or Anduril's Barracuda 500M cruise missile. It points to Fury expanding beyond air-to-air combat into air-to-surface strike as the US Air Force's CCA programme moves towards operational service around the end of the decade.",
+          "also_reported": []
+        },
+        {
+          "title": "DoD wants swarms of X-ray drones to detect nuclear bombs",
+          "link": "https://www.defensenews.com/industry/techwatch/2026/12/29/dod-wants-swarms-of-x-ray-drones-to-detect-nuclear-bombs/",
+          "source": "Defense News",
+          "published": "2026-12-29T20:32:48+00:00",
+          "summary": "The Defense Threat Reduction Agency has issued a small-business solicitation for swarms of drones carrying X-ray scanners. The drones would inspect suspected nuclear, chemical or other WMD devices from up to five kilometres away without moving them. The aim is to keep bomb disposal teams out of contaminated zones, although fitting X-ray sources and detectors onto small drones is a major technical challenge.",
+          "also_reported": [
+            {
+              "source": "C4ISRNet",
+              "link": "https://www.c4isrnet.com/industry/techwatch/2026/12/29/dod-wants-swarms-of-x-ray-drones-to-detect-nuclear-bombs/"
+            }
+          ]
+        },
+        {
+          "title": "Trump says Cuban drones ‘had a lot of bite.’ Experts are divided.",
+          "link": "https://www.defensenews.com/industry/techwatch/2026/12/29/trump-says-cuban-drones-had-a-lot-of-bite-experts-are-divided/",
+          "source": "Defense News",
+          "published": "2026-12-29T17:56:28+00:00",
+          "summary": "After the US bombed warehouses in Havana's port, Cuban President Díaz-Canel said Cuba has no offensive weapons to attack the US and will try to avoid escalation. Trump and Hegseth justified the strike by pointing to a covert Cuban build-up of attack drones, reportedly with Iranian links. Experts are divided, with some judging the drones shown by the administration to be unsophisticated commercial types such as the Skywalker X8.",
+          "also_reported": [
+            {
+              "source": "Army Technology",
+              "link": "https://www.army-technology.com/news/us-military-strike-cuba/"
+            }
+          ]
+        },
+        {
+          "title": "Turkish warship destroys jet-powered drone at sea",
+          "link": "https://ukdefencejournal.org.uk/turkish-warship-destroys-jet-powered-drone-at-sea/",
+          "source": "UK Defence Journal",
+          "published": "2026-12-30T05:00:23+00:00",
+          "summary": "ASELSAN's GÖKDENİZ naval close-in weapon system destroyed a high-speed, jet-powered target drone in a live-fire demonstration off northern Turkey. The engagement was semi-autonomous, with the operator only authorising the shot. The system also has a fully autonomous mode and is being offered in a containerised version to protect commercial vessels against drones and cruise missiles.",
+          "also_reported": []
+        },
+        {
+          "title": "Japanese warship fires new anti-ship missile off Iwo Jima",
+          "link": "https://ukdefencejournal.org.uk/japanese-warship-fires-new-anti-ship-missile-off-iwo-jima/",
+          "source": "UK Defence Journal",
+          "published": "2026-12-29T23:10:21+00:00",
+          "summary": "Japan's Ministry of Defense has completed six test launches near Iwo Jima of the ship-launched version of its upgraded Type 12 anti-ship missile, confirming its planned flight performance. The low-observable missile is part of Japan's drive for stand-off defence capabilities and is now close to completing development.",
+          "also_reported": []
+        },
+        {
+          "title": "Italian warship shoots down ballistic missile",
+          "link": "https://ukdefencejournal.org.uk/italian-warship-shoots-down-ballistic-missile/",
+          "source": "UK Defence Journal",
+          "published": "2026-12-29T22:00:43+00:00",
+          "summary": "The Italian Navy ship Giovanni delle Bande Nere intercepted a ballistic missile target with two Aster 30 Block 1NT missiles at a NATO range on Crete. This was the first ballistic intercept by a Thaon di Revel-class ship. The result is relevant to the UK, as the Royal Navy's Type 45 destroyers are being upgraded to fire the same Block 1NT variant under Sea Viper Evolution.",
+          "also_reported": []
+        },
+        {
+          "title": "French warship downs drone off coast",
+          "link": "https://ukdefencejournal.org.uk/french-warship-downs-drone-off-coast/",
+          "source": "UK Defence Journal",
+          "published": "2026-12-29T21:42:50+00:00",
+          "summary": "The French frigate Languedoc fired an Aster 15 missile at an aerial target off the Var coast on 1 December in a training shot. The ship previously downed Houthi drones with Aster 15s, prompting French debate over spending roughly €1 million per missile on drones worth under €50,000. France is also doubling the Aster load-out of its new FDI frigates.",
+          "also_reported": []
+        },
+        {
+          "title": "U.S. Navy flies Stingray drone tanker to Patuxent River",
+          "link": "https://ukdefencejournal.org.uk/u-s-navy-flies-stingray-drone-tanker-to-patuxent-river/",
+          "source": "UK Defence Journal",
+          "published": "2026-12-29T14:00:19+00:00",
+          "summary": "The US Navy's MQ-25A Stingray uncrewed carrier tanker flew from Illinois to NAS Patuxent River, controlled beyond line of sight by the MD-5 ground station using Lockheed Martin's MDCX autonomy software. The milestone moves the Navy closer to routine carrier-based drone refuelling, which would free Super Hornets for combat missions.",
+          "also_reported": []
+        },
+        {
+          "title": "American warship downs twelve drones and four missiles",
+          "link": "https://ukdefencejournal.org.uk/american-warship-downs-twelve-drones-and-four-missiles/",
+          "source": "UK Defence Journal",
+          "published": "2026-12-29T13:25:23+00:00",
+          "summary": "USS Spruance returned to San Diego after a 12-month deployment during which it destroyed 12 drones and four anti-ship cruise missiles and fired Tomahawks at Iranian targets in Operation Epic Fury. It also enforced blockade operations near the Strait of Hormuz. The figures give a rare insight into the air defence load carried by a single destroyer in the conflict.",
+          "also_reported": []
+        },
+        {
+          "title": "British warship fires off new missile for first time",
+          "link": "https://ukdefencejournal.org.uk/british-warship-fires-off-new-missile-for-first-time/",
+          "source": "UK Defence Journal",
+          "published": "2026-12-29T13:05:08+00:00",
+          "summary": "HMS St Albans returned to Devonport after a busy year that included its first-ever Sea Ceptor missile firing and tracking of Russian submarines near UK waters. The Type 23 frigate was named the Royal Navy's most efficient frigate and won the Under Water Warfare Trophy.",
+          "also_reported": []
+        },
+        {
+          "title": "Space Command wargames commercial role in missile defence",
+          "link": "https://ukdefencejournal.org.uk/space-command-wargames-commercial-role-in-missile-defence/",
+          "source": "UK Defence Journal",
+          "published": "2026-12-29T13:00:35+00:00",
+          "summary": "US Space Command held its fourth and final APOLLO INSIGHT wargame of 2026, testing how commercial space sensors and satellite communications could support missile defence. The exercise involved 201 participants from 79 companies. The UK is a founding partner of the related Operation Olympic Defender coalition.",
+          "also_reported": []
+        },
+        {
+          "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+          "link": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "published": "2026-12-29T16:44:33+00:00",
+          "summary": "Finnish President Alexander Stubb told the BBC that Vladimir Putin apologised for a downed Russian missile. Stubb said such an apology from Putin is quite rare.",
+          "also_reported": [
+            {
+              "source": "Airforce Technology",
+              "link": "https://www.airforce-technology.com/news/russia-missile-incursion-finland/"
+            }
+          ]
+        },
+        {
+          "title": "Japan approves record $82.4bn defence budget focused on drones",
+          "link": "https://www.army-technology.com/news/japan-defence-budget-record/",
+          "source": "Army Technology",
+          "published": "2026-12-29T09:54:23+00:00",
+          "summary": "Japan's Cabinet has approved a record draft defence budget of over ¥13.4tn ($82.4bn) for the year from April, nearly 50% above 2026, with a focus on drones.",
+          "also_reported": []
+        },
+        {
+          "title": "Kratos lands $84.6m contract modification for BQM-167A target drones",
+          "link": "https://www.airforce-technology.com/news/kratos-bqm-167a-drones-contract/",
+          "source": "Airforce Technology",
+          "published": "2026-12-29T11:00:30+00:00",
+          "summary": "Kratos has received an $84.6m ceiling increase to its US Air Force contract for BQM-167A subscale aerial target drones.",
+          "also_reported": []
+        }
+      ]
+    }
+  ]
+}
