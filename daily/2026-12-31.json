@@ -1,0 +1,145 @@
+{
+  "date": "2026-12-31",
+  "made_at": "2026-12-31T06:19+00:00",
+  "overview": "Counter-drone and air defence dominate the day's coverage. Neros has begun shipping its low-cost Bandit interceptor to Ukraine, US special forces and the Marines, and Finland has approved a counter-drone radar purchase after shooting down a Russian cruise missile. NATO has also turned its Baltic air policing mission into a broader air defence mission. In the Ukraine war, a second 48-hour New Year ceasefire has begun after deadly strikes on both sides, and a former US ambassador argues that the US strike on Cuba gives Moscow a fresh justification for its invasion. Other notable items are the UK-Ukraine partnership on secure AI data sharing, Turkey's removal of its Russian S-400 system as a possible route back into the F-35 programme, and US tests of the Minuteman III ICBM and a new SeaSparrow launcher.",
+  "topics": [
+    {
+      "name": "Ukraine war",
+      "stories": [
+        {
+          "title": "US strike on Cuba gives Russia justification for war in Ukraine, former US ambassador says",
+          "link": "https://www.defensenews.com/global/2026/12/30/us-strike-on-cuba-gives-russia-justification-for-war-in-ukraine-former-us-ambassador-says/",
+          "source": "Defense News",
+          "published": "2026-12-31T01:47:56+00:00",
+          "summary": "A former US ambassador, Ian Kelly, says President Trump's strike on a weapons facility at Havana's naval shipyard hands Russia a fresh justification for its war in Ukraine, even though Putin has publicly condemned the attack. Kyiv has avoided directly criticising Washington, while some Ukrainian officials fear the strike could further delay US weapons deliveries, which have already been stalled for months. Kelly thinks such delays are unlikely because the strike did not use the interceptors Ukraine wants.",
+          "also_reported": []
+        },
+        {
+          "title": "Britain builds secure AI data system to work with Ukraine",
+          "link": "https://ukdefencejournal.org.uk/britain-builds-secure-ai-data-system-to-work-with-ukraine/",
+          "source": "UK Defence Journal",
+          "published": "2026-12-30T16:00:31+00:00",
+          "summary": "The Ministry of Defence's Rapid AI Delivery Taskforce is working with London firm Valarian to build a secure system for sharing sensitive military data with Ukraine and other allies, so they can develop defence AI while each country keeps control of its own data. The project falls under the UK-Ukraine AI Partnership and aims to combine Ukrainian battlefield experience with British expertise while strengthening sovereign capability.",
+          "also_reported": []
+        },
+        {
+          "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+          "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "published": "2026-12-30T21:03:27+00:00",
+          "summary": "A second 48-hour ceasefire between Ukraine and Russia has taken effect for the New Year, due to last until the evening of 1 January. It follows deadly strikes from both sides.",
+          "also_reported": [
+            {
+              "source": "BBC News",
+              "link": "https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "title": "Watch: Combining life on Kyiv's front line and backstage at the ballet",
+          "link": "https://www.bbc.co.uk/news/videos/cr7443w7kyp7o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "published": "2026-12-30T13:02:34+00:00",
+          "summary": "Oleh Tokar divides his time between working backstage at the ballet in Kyiv and hunting down Russian drones heading for the capital.",
+          "also_reported": []
+        }
+      ]
+    },
+    {
+      "name": "Defence start-ups",
+      "stories": []
+    },
+    {
+      "name": "AI in defence",
+      "stories": [
+        {
+          "title": "SOCOM, Marines get autonomous drone killer that can take out Shaheds",
+          "link": "https://www.defensenews.com/industry/techwatch/2026/12/30/socom-marines-get-autonomous-drone-killer-that-can-take-out-shaheds/",
+          "source": "Defense News",
+          "published": "2026-12-30T19:36:07+00:00",
+          "summary": "Neros has begun shipping its Bandit autonomous drone interceptor, which flies at nearly 300 km/h, to Ukraine, US Special Operations Command and the US Marine Corps. It is designed to collide with hostile drones up to Group 3, including Shaheds, at a low unit cost. Its arrival comes amid a continuing debate over whether cheap single-use interceptors or more flexible multi-role systems are the better way to counter drones.",
+          "also_reported": [
+            {
+              "source": "C4ISRNet",
+              "link": "https://www.c4isrnet.com/industry/techwatch/2026/12/30/socom-marines-get-autonomous-drone-killer-that-can-take-out-shaheds/"
+            }
+          ]
+        },
+        {
+          "title": "Britain builds secure AI data system to work with Ukraine",
+          "link": "https://ukdefencejournal.org.uk/britain-builds-secure-ai-data-system-to-work-with-ukraine/",
+          "source": "UK Defence Journal",
+          "published": "2026-12-30T16:00:31+00:00",
+          "summary": "The Ministry of Defence's Rapid AI Delivery Taskforce is working with London firm Valarian to build a secure system for sharing sensitive military data with Ukraine and other allies, so they can develop defence AI while each country keeps control of its own data. The project falls under the UK-Ukraine AI Partnership and aims to combine Ukrainian battlefield experience with British expertise while strengthening sovereign capability.",
+          "also_reported": []
+        }
+      ]
+    },
+    {
+      "name": "Missile and drone warfare",
+      "stories": [
+        {
+          "title": "SOCOM, Marines get autonomous drone killer that can take out Shaheds",
+          "link": "https://www.defensenews.com/industry/techwatch/2026/12/30/socom-marines-get-autonomous-drone-killer-that-can-take-out-shaheds/",
+          "source": "Defense News",
+          "published": "2026-12-30T19:36:07+00:00",
+          "summary": "Neros has begun shipping its Bandit autonomous drone interceptor, which flies at nearly 300 km/h, to Ukraine, US Special Operations Command and the US Marine Corps. It is designed to collide with hostile drones up to Group 3, including Shaheds, at a low unit cost. Its arrival comes amid a continuing debate over whether cheap single-use interceptors or more flexible multi-role systems are the better way to counter drones.",
+          "also_reported": [
+            {
+              "source": "C4ISRNet",
+              "link": "https://www.c4isrnet.com/industry/techwatch/2026/12/30/socom-marines-get-autonomous-drone-killer-that-can-take-out-shaheds/"
+            }
+          ]
+        },
+        {
+          "title": "Turkey confirms departure of Russian air-defense system at heart of F-35 dispute",
+          "link": "https://www.defensenews.com/global/europe/2026/12/30/turkey-confirms-departure-of-russian-air-defense-system-at-heart-of-f-35-dispute/",
+          "source": "Defense News",
+          "published": "2026-12-30T12:01:16+00:00",
+          "summary": "Turkey's defence ministry says the Russian-made S-400 air defence system has left the country and has notified US Defense Secretary Pete Hegseth. The letter could provide the documentary basis for readmitting Turkey to the F-35 programme. The system's destination has not been disclosed, and Indonesia has denied reports that it will take it.",
+          "also_reported": []
+        },
+        {
+          "title": "U.S. Navy fires SeaSparrow missile from new launcher",
+          "link": "https://ukdefencejournal.org.uk/u-s-navy-fires-seasparrow-missile-from-new-launcher/",
+          "source": "UK Defence Journal",
+          "published": "2026-12-31T05:00:13+00:00",
+          "summary": "The US Navy has completed live-fire tests at China Lake of the Adaptable Deck Launcher, including the launch of an Evolved SeaSparrow Missile. The launcher is meant to replace the MK 29 on carriers and amphibious assault ships and would double their ESSM magazine capacity. Test data will guide design changes ahead of shipboard use.",
+          "also_reported": []
+        },
+        {
+          "title": "American nuclear missile flies four thousand miles in test",
+          "link": "https://ukdefencejournal.org.uk/american-nuclear-missile-flies-four-thousand-miles-in-test/",
+          "source": "UK Defence Journal",
+          "published": "2026-12-30T19:00:23+00:00",
+          "summary": "The US Air Force carried out a test launch of an unarmed Minuteman III ICBM from Vandenberg on 17 November, flying about 4,200 miles to a test range near Kwajalein Atoll. The test, designated Glory Trip 257, validates the readiness of the ageing nuclear deterrent until the Sentinel replacement arrives in the early 2030s.",
+          "also_reported": []
+        },
+        {
+          "title": "Belgium hands over Baltic air defence role to Italy",
+          "link": "https://ukdefencejournal.org.uk/belgium-hands-over-baltic-air-defence-role-to-italy/",
+          "source": "UK Defence Journal",
+          "published": "2026-12-30T17:00:41+00:00",
+          "summary": "Belgian Air Component personnel have finished reinforcing the Italian detachment at Šiauliai on NATO's Baltic air defence mission, and Italy will continue operations from the base. The mission has been converted from air policing into a broader air defence mission covering drones and cruise and ballistic missiles. The change follows a year of repeated drone incursions on the eastern flank and Finland's interception of a suspected Russian cruise missile.",
+          "also_reported": []
+        },
+        {
+          "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+          "link": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "published": "2026-12-31T04:03:45+00:00",
+          "summary": "Al Jazeera cameraman Al-Tayeb Hassan was killed in a drone strike on a hotel in Sudan, amid reports of multiple explosions across Gedaref city.",
+          "also_reported": []
+        },
+        {
+          "title": "Finland approves $85 radar deal after Russian missile airspace breach",
+          "link": "https://www.army-technology.com/news/finland-drones-radar-acquisition/",
+          "source": "Army Technology",
+          "published": "2026-12-30T09:22:34+00:00",
+          "summary": "Finland has approved a counter-drone radar purchase worth about €80m ($85m). The decision came days after Finland shot down an armed Russian cruise missile that had entered its airspace.",
+          "also_reported": []
+        }
+      ]
+    }
+  ]
+}
