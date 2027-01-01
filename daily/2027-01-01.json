@@ -1,0 +1,78 @@
+{
+  "date": "2027-01-01",
+  "made_at": "2027-01-01T06:20+00:00",
+  "overview": "Satellite communications have become a critical vulnerability for Ukraine, with Russian jamming and SpaceX's throttling of Starlink driving European efforts to build an independent alternative, although most projects remain years away. In the Gulf, US forces continue to counter Iranian sea drones, mines, cruise missiles and one-way attack drones around the Strait of Hormuz, with the Royal Navy contributing uncrewed mine countermeasure and drone boat capabilities. Elsewhere, a short BBC report says Russia and Ukraine have exchanged prisoners under a 48-hour new year truce that is largely holding despite alleged violations, and a drone strike in Sudan killed an Al Jazeera cameraman. European air defence procurement continues, with the Czech Republic buying IRIS-T missiles for its Gripens.",
+  "topics": [
+    {
+      "name": "Ukraine war",
+      "stories": [
+        {
+          "title": "Slowed by SpaceX, jammed by Russia: Ukraine and allies need a Starlink satellite substitute fast",
+          "link": "https://www.defensenews.com/global/europe/2026/12/31/slowed-by-spacex-jammed-by-russia-ukraine-and-allies-need-a-starlink-satellite-substitute-fast/",
+          "source": "Defense News",
+          "published": "2026-12-31T17:45:10+00:00",
+          "summary": "Ukrainian officials say new Russian electronic warfare systems are cutting the Starshield satellite links that Ukrainian drones depend on, compounding earlier concerns after SpaceX capped Starlink-based connections in Ukraine at 80 mph over what it called unauthorised drone use. Ukraine's commander-in-chief said troops now need two to three times as many drones per target, though he described the impact as not critical. The problems are adding urgency to European efforts to field an alternative, including OneWeb, ICEYE and Nokia plans, GOVSATCOM and IRIS², although most of these remain years away.",
+          "also_reported": [
+            {
+              "source": "C4ISRNet",
+              "link": "https://www.c4isrnet.com/global/europe/2026/12/31/slowed-by-spacex-jammed-by-russia-ukraine-and-allies-need-a-starlink-satellite-substitute-fast/"
+            }
+          ]
+        },
+        {
+          "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+          "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "published": "2026-12-31T20:15:31+00:00",
+          "summary": "Russia and Ukraine have exchanged more prisoners, and a 48-hour new year truce appears to be largely holding. Both sides allege violations, and Ukraine says three people were killed on the first day.",
+          "also_reported": []
+        }
+      ]
+    },
+    {
+      "name": "Defence start-ups",
+      "stories": []
+    },
+    {
+      "name": "AI in defence",
+      "stories": []
+    },
+    {
+      "name": "Missile and drone warfare",
+      "stories": [
+        {
+          "title": "American aircraft destroys Iranian mine-laying drone boat",
+          "link": "https://ukdefencejournal.org.uk/american-aircraft-destroys-iranian-mine-laying-drone-boat/",
+          "source": "UK Defence Journal",
+          "published": "2027-01-01T06:00:24+00:00",
+          "summary": "US Central Command says an American aircraft destroyed an Iranian IRGC uncrewed surface vessel that was attempting to lay sea mines in the Strait of Hormuz on 29 November, and further sea drones were destroyed on 3 and 28 December. Competing US and Iranian claims about whether the strait is mined directly affect shipping and insurance decisions. Britain is preparing RFA Lyme Bay as a mothership for autonomous mine countermeasure systems.",
+          "also_reported": []
+        },
+        {
+          "title": "Czech Republic buys new missiles for its Gripen fighters",
+          "link": "https://ukdefencejournal.org.uk/czech-republic-buys-new-missiles-for-its-gripen-fighters/",
+          "source": "UK Defence Journal",
+          "published": "2026-12-31T23:00:19+00:00",
+          "summary": "The Czech Republic has signed a contract with Diehl Defence for IRIS-T air-to-air missiles to arm its 14 leased JAS 39 Gripen fighters, which carry out national and NATO air policing. The purchase improves interoperability with allies while Prague prepares to replace the Gripens with 24 F-35As from 2031.",
+          "also_reported": []
+        },
+        {
+          "title": "American destroyer downs twelve drones and four missiles",
+          "link": "https://ukdefencejournal.org.uk/american-destroyer-downs-twelve-drones-and-four-missiles/",
+          "source": "UK Defence Journal",
+          "published": "2026-12-31T19:10:28+00:00",
+          "summary": "The destroyer USS Spruance has returned to San Diego after a 12-month deployment in which it shot down 12 drones and four anti-ship cruise missiles and fired dozens of Tomahawks at Iranian military targets during Operation Epic Fury. The ship also led probing manoeuvres near the Strait of Hormuz and enforced blockade operations, underlining the intensity of the missile and drone threat to naval forces in the region.",
+          "also_reported": []
+        },
+        {
+          "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+          "link": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "published": "2026-12-31T10:52:37+00:00",
+          "summary": "Al Jazeera says its cameraman Al-Tayeb Hassan was killed in a drone strike on a hotel in Sudan's Gedaref city, amid reports of multiple explosions there.",
+          "also_reported": []
+        }
+      ]
+    }
+  ]
+}
